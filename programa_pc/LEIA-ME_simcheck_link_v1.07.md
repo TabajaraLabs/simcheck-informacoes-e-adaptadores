@@ -1,5 +1,7 @@
 # SIMCHECK Link v1.07 (01/01/2027) - o que mudou
 
+**Sem Python:** no GitHub há o executável pronto para Windows, `SIMCHECK_Link_v1.07.exe` (gerado em 01/01/2027 pelo `gera_exe.bat`). Por não ser assinado, o Windows ou o antivírus podem avisar.
+
 ## Novo na 1.07: aba SIMCHECK II (experimental)
 Feita a partir da ROM 1.55 e do programa original, **sem nenhum SIMCHECK II para testar**. O teste foi só contra um aparelho simulado.
 

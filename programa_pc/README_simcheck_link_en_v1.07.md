@@ -1,5 +1,7 @@
 # SIMCHECK Link v1.07 (2027-01-01)
 
+**Without Python:** GitHub has a ready-made Windows executable, `SIMCHECK_Link_v1.07.exe` (built on 2027-01-01 with `gera_exe.bat`). It is not signed, so Windows or your antivirus may warn about it.
+
 ## New in 1.07: SIMCHECK II tab (experimental)
 Built from the 1.55 ROM and the original program, **with no SIMCHECK II to test it on**. It was only tested against a simulated unit.
 
