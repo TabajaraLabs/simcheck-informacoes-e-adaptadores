@@ -43,7 +43,7 @@ Todo adaptador fala com o SIMCHECK por um único pino extra do conector:
 
 ### SIMCHECK Link
 
-Tela do SIMCHECK no PC, teclas remotas, desenho dos chips ou do pente com o pino a conferir, registro dos testes com relatório e planilha, e cópia do setup. Reconhece sozinho o Bank Adapter, a 40-BIT PORT (pentes de 72 pinos) e o testador de SRAM. Para o SIMCHECK / SIMCHECK PLUS clássico, firmware 2.54; Para o **SIMCHECK II** há uma [aba experimental](programa_pc/SIMCHECK_II_protocolo_v1.01.md), nunca testada num aparelho. Abre em português ou inglês, conforme o idioma do sistema, e traz três demonstrações que rodam sem o aparelho. Instruções em [programa_pc](programa_pc/LEIA-ME_simcheck_link_v1.07.md).
+Tela do SIMCHECK no PC, teclas remotas, desenho dos chips ou do pente com o pino a conferir, registro dos testes com relatório e planilha, e cópia do setup. Reconhece sozinho o Bank Adapter, a 40-BIT PORT (pentes de 72 pinos) e o testador de SRAM. Para o SIMCHECK / SIMCHECK PLUS clássico, firmware 2.54. Para o **SIMCHECK II** há uma [aba experimental](programa_pc/SIMCHECK_II_protocolo_v1.01.md), nunca testada num aparelho. Abre em português ou inglês, conforme o idioma do sistema, e traz três demonstrações que rodam sem o aparelho. Instruções em [programa_pc](programa_pc/LEIA-ME_simcheck_link_v1.07.md).
 
 ![SIMCHECK Link com um pente de 72 pinos](docs/figuras/simcheck_link_pt_v1.03.png)
 
@@ -174,7 +174,7 @@ Every adapter talks to SIMCHECK through a single extra pin on the connector:
 
 ### SIMCHECK Link
 
-The SIMCHECK screen on your PC, remote keys, a drawing of the chips or module with the pin to check, a test log with report and spreadsheet, and setup backup. It recognizes the Bank Adapter, the 40-BIT PORT (72-pin modules) and the SRAM tester by itself. For the classic SIMCHECK / SIMCHECK PLUS with firmware 2.54; For the **SIMCHECK II** there is an [experimental tab](programa_pc/SIMCHECK_II_protocol_v1.01.md), never tested on a unit. It starts in Portuguese or English, following the system language, and includes three demos that run without the unit. Instructions in [programa_pc](programa_pc/README_simcheck_link_en_v1.07.md).
+The SIMCHECK screen on your PC, remote keys, a drawing of the chips or module with the pin to check, a test log with report and spreadsheet, and setup backup. It recognizes the Bank Adapter, the 40-BIT PORT (72-pin modules) and the SRAM tester by itself. For the classic SIMCHECK / SIMCHECK PLUS with firmware 2.54. For the **SIMCHECK II** there is an [experimental tab](programa_pc/SIMCHECK_II_protocol_v1.01.md), never tested on a unit. It starts in Portuguese or English, following the system language, and includes three demos that run without the unit. Instructions in [programa_pc](programa_pc/README_simcheck_link_en_v1.07.md).
 
 ![SIMCHECK Link with a 72-pin module](docs/figuras/simcheck_link_en_v1.03.png)
 
