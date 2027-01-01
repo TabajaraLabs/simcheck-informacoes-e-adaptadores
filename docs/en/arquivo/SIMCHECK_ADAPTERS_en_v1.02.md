@@ -194,9 +194,9 @@ In the menu: F1 enters, F2 goes to the next one, ESC goes back. In all tests exc
 
 Folder `bank_adapter/novo_dip16`. Same logic and same outline as the original.
 
-![3D view of the board](../../figuras/placa_dip16_3d_v1.01.png)
+![3D view of the board](../../figuras/arquivo/placa_dip16_3d_v1.01.png)
 
-![board drawing](../../figuras/placa_dip16_v1.01.png)
+![board drawing](../../figuras/arquivo/placa_dip16_v1.01.png)
 
 | Qty | Part |
 |---|---|

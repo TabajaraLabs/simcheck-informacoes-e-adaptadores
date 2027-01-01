@@ -162,9 +162,9 @@ No menu: F1 entra, F2 passa ao próximo, ESC volta. Do teste 1 ao 6, menos no 4,
 
 Pasta `bank_adapter/novo_dip16`. Mesma lógica e mesmo formato da original.
 
-![placa em 3D](../../figuras/placa_dip16_3d_v1.01.png)
+![placa em 3D](../../figuras/arquivo/placa_dip16_3d_v1.01.png)
 
-![desenho da placa](../../figuras/placa_dip16_v1.01.png)
+![desenho da placa](../../figuras/arquivo/placa_dip16_v1.01.png)
 
 | Qtde | Peça |
 |---|---|

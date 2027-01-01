@@ -1,6 +1,6 @@
-# SIMCHECK: como funcionam os adaptadores (v1.04, 01/01/2027)
+# SIMCHECK: como funcionam os adaptadores (v1.05, 01/01/2027)
 
-*[English version](../en/SIMCHECK_ADAPTERS_en_v1.04.md)*
+*[English version](../en/SIMCHECK_ADAPTERS_en_v1.05.md)*
 
 Certeza de cada informação: **[ROM]** lido no código da ROM 2.54; **[FOTO]** trilhas nas fotos; **[MED]** medido na bancada; **[MAN]** manual; **[INF]** dedução minha, falta conferir.
 
@@ -166,9 +166,13 @@ No menu: F1 entra, F2 passa ao próximo, ESC volta. Do teste 1 ao 6, menos no 4,
 
 Pasta `bank_adapter/novo_dip16`. Mesma lógica e mesmo formato da original.
 
-![placa em 3D](../figuras/placa_dip16_3d_v1.01.png)
+![placa em 3D](../figuras/placa_dip16_3d_v1.02.png)
 
-![desenho da placa](../figuras/placa_dip16_v1.01.png)
+![desenho da placa](../figuras/placa_dip16_v1.02.png)
+
+Verso, com os textos no cobre:
+
+![verso da placa](../figuras/placa_dip16_verso_v1.02.png)
 
 | Qtde | Peça |
 |---|---|
@@ -187,7 +191,8 @@ Pasta `bank_adapter/novo_dip16`. Mesma lógica e mesmo formato da original.
 - **Furos dos ZIF:** 1,0 mm, iguais aos da barra de pinos. Os pinos do soquete ZIF são mais grossos que os de um CI.
 - **Medidas:** o contorno saiu das fotos, com o conector como régua (erro de uns 2 mm). Imprima em 1:1 e ponha sobre a original antes de mandar fazer.
 - O J1 é uma barra reta para baixo, como na original.
-- **Não está roteada nem foi montada.** O DRC só tem as ligações por fazer e um aviso de serigrafia.
+- **Roteada na v1.02** por roteador automático (Freerouting): sinais de 0,3 mm, vias de 0,9/0,45 mm e malha de GND nas duas faces. O DRC não tem erros nem ligações faltando, só dois avisos de serigrafia na borda.
+- **Ainda não foi fabricada nem montada.**
 
 ### 5.1 Resultado da simulação
 
@@ -211,9 +216,13 @@ A ROM original rodou contra a **netlist exportada do KiCad**, com relés, transi
 
 ## 7. Adaptador DIP de 1 e 4 bits
 
-Pasta `adaptador_1e4bits`. Testa um chip por vez e é só de ligações: quatro soquetes, um resistor e uma chave. O projeto é de 2018, feito no Eagle, e foi convertido para o KiCad com as mesmas posições. As trilhas também são as originais, menos as do XU2, corrigidas na v1.02.
+Pasta `adaptador_1e4bits`. Testa um chip por vez e é só de ligações: quatro soquetes, um resistor e uma chave. O projeto é de 2018, feito no Eagle, e foi convertido para o KiCad com as mesmas posições. Na v1.03 as trilhas foram refeitas por roteador automático (Freerouting), com malha de GND nas duas faces. O traçado de 2018, com o XU2 já corrigido, é o da v1.02, em `arquivo`.
 
-![adaptador de 1 e 4 bits](../figuras/placa_1e4bits_3d_v1.02.png)
+![adaptador de 1 e 4 bits](../figuras/placa_1e4bits_3d_v1.03.png)
+
+Verso, com os textos no cobre:
+
+![verso do adaptador](../figuras/placa_1e4bits_verso_v1.03.png)
 
 | Soquete | Chip | Chave |
 |---|---|---|
@@ -225,4 +234,4 @@ Pasta `adaptador_1e4bits`. Testa um chip por vez e é só de ligações: quatro 
 - **Nomes das linhas de dados:** neste esquema vão de DQ1 a DQ8, e no resto do guia de DQ0 a DQ7. O DQ8 daqui é o DQ7 de lá.
 - **XU2 corrigido na v1.02:** o desenho de 2018 tinha o pino 16 no GND e o /CAS no pino 4, e assim um 1Mx1 não funciona. Agora o **/CAS está no pino 16 e o pino 4 fica livre**. Quem montou a placa de 2018 deve fazer a mesma mudança com corte de trilha e fio. A v1.01 está em `arquivo`.
 - **Mudança em relação ao Eagle:** os furos dos soquetes passaram de 0,81 para 1,016 mm, o mesmo da barra de pinos, para aceitar soquetes ZIF.
-- **Conferência:** fora a correção do XU2, as ligações são iguais às do Eagle. Esquema e placa batem nos 109 pinos, e o DRC não tem erros nem ligações faltando, só avisos de serigrafia e de biblioteca. A v1.02 ainda não foi fabricada.
+- **Conferência:** fora a correção do XU2, as ligações são iguais às do Eagle. Esquema e placa batem nos 109 pinos, e o DRC não tem erros nem ligações faltando, só avisos de serigrafia e de biblioteca. A v1.03 ainda não foi fabricada.

@@ -194,9 +194,9 @@ In the menu: F1 enters, F2 goes to the next one, ESC goes back. In all tests exc
 
 Folder `bank_adapter/novo_dip16`. Same logic and same outline as the original.
 
-![3D view of the board](../../figuras/placa_dip16_3d_v1.01.png)
+![3D view of the board](../../figuras/arquivo/placa_dip16_3d_v1.01.png)
 
-![board drawing](../../figuras/placa_dip16_v1.01.png)
+![board drawing](../../figuras/arquivo/placa_dip16_v1.01.png)
 
 | Qty | Part |
 |---|---|
@@ -241,7 +241,7 @@ The original ROM was run against the **netlist exported from KiCad**, with relay
 
 Folder `adaptador_1e4bits`. It tests one chip at a time and is wiring only: four sockets, one resistor and one switch. The design dates from 2018, was made in Eagle, and was converted to KiCad with the same positions. The traces are also the original ones, except at XU2, which was fixed in v1.02.
 
-![1-bit / 4-bit adapter](../../figuras/placa_1e4bits_3d_v1.02.png)
+![1-bit / 4-bit adapter](../../figuras/arquivo/placa_1e4bits_3d_v1.02.png)
 
 | Socket | Chip | Switch |
 |---|---|---|

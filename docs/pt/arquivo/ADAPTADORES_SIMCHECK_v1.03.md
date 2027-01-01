@@ -162,9 +162,9 @@ No menu: F1 entra, F2 passa ao próximo, ESC volta. Do teste 1 ao 6, menos no 4,
 
 Pasta `bank_adapter/novo_dip16`. Mesma lógica e mesmo formato da original.
 
-![placa em 3D](../../figuras/placa_dip16_3d_v1.01.png)
+![placa em 3D](../../figuras/arquivo/placa_dip16_3d_v1.01.png)
 
-![desenho da placa](../../figuras/placa_dip16_v1.01.png)
+![desenho da placa](../../figuras/arquivo/placa_dip16_v1.01.png)
 
 | Qtde | Peça |
 |---|---|
@@ -209,7 +209,7 @@ A ROM original rodou contra a **netlist exportada do KiCad**, com relés, transi
 
 Pasta `adaptador_1e4bits`. Testa um chip por vez e é só de ligações: quatro soquetes, um resistor e uma chave. O projeto é de 2018, feito no Eagle, e foi convertido para o KiCad com as mesmas posições. As trilhas também são as originais, menos as do XU2, corrigidas na v1.02.
 
-![adaptador de 1 e 4 bits](../../figuras/placa_1e4bits_3d_v1.02.png)
+![adaptador de 1 e 4 bits](../../figuras/arquivo/placa_1e4bits_3d_v1.02.png)
 
 | Soquete | Chip | Chave |
 |---|---|---|
