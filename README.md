@@ -43,13 +43,13 @@ Todo adaptador fala com o SIMCHECK por um único pino extra do conector:
 
 ### SIMCHECK Link
 
-Tela do SIMCHECK no PC, teclas remotas, desenho dos chips ou do pente com o pino a conferir, registro dos testes com relatório e planilha, e cópia do setup. Reconhece sozinho o Bank Adapter, a 40-BIT PORT (pentes de 72 pinos) e o testador de SRAM. Para o SIMCHECK / SIMCHECK PLUS clássico, firmware 2.54; **não serve para o SIMCHECK II**. Abre em português ou inglês, conforme o idioma do sistema, e traz três demonstrações que rodam sem o aparelho. Instruções em [programa_pc](programa_pc/LEIA-ME_simcheck_link_v1.06.md).
+Tela do SIMCHECK no PC, teclas remotas, desenho dos chips ou do pente com o pino a conferir, registro dos testes com relatório e planilha, e cópia do setup. Reconhece sozinho o Bank Adapter, a 40-BIT PORT (pentes de 72 pinos) e o testador de SRAM. Para o SIMCHECK / SIMCHECK PLUS clássico, firmware 2.54; Para o **SIMCHECK II** há uma [aba experimental](programa_pc/SIMCHECK_II_protocolo_v1.01.md), nunca testada num aparelho. Abre em português ou inglês, conforme o idioma do sistema, e traz três demonstrações que rodam sem o aparelho. Instruções em [programa_pc](programa_pc/LEIA-ME_simcheck_link_v1.07.md).
 
 ![SIMCHECK Link com um pente de 72 pinos](docs/figuras/simcheck_link_pt_v1.03.png)
 
 ### ROM 2.55 e leitura/gravação de memórias
 
-A [ROM Tabajara](rom_tabajara/LEIA-ME_rom_v1.02.md) é um patch sobre a 2.54 que acrescenta um monitor pela serial. Com ela, o SIMCHECK Link 1.06 ganha a aba **Ler e gravar**: NVRAM, relógio, EEPROM, FRAM e SRAM no soquete do testador de SRAM (a situação de cada chip está no [LEIA-ME do programa](programa_pc/LEIA-ME_simcheck_link_v1.06.md)). **Na tela inicial o aparelho testa e apaga o chip que estiver no soquete**: siga os avisos do programa.
+A [ROM Tabajara](rom_tabajara/LEIA-ME_rom_v1.02.md) é um patch sobre a 2.54 que acrescenta um monitor pela serial. Com ela, o SIMCHECK Link 1.07 ganha a aba **Ler e gravar**: NVRAM, relógio, EEPROM, FRAM e SRAM no soquete do testador de SRAM (a situação de cada chip está no [LEIA-ME do programa](programa_pc/LEIA-ME_simcheck_link_v1.07.md)). **Na tela inicial o aparelho testa e apaga o chip que estiver no soquete**: siga os avisos do programa.
 
 ![O monitor no visor](docs/figuras/foto_rom_tabajara_monitor.jpg)
 
@@ -174,13 +174,13 @@ Every adapter talks to SIMCHECK through a single extra pin on the connector:
 
 ### SIMCHECK Link
 
-The SIMCHECK screen on your PC, remote keys, a drawing of the chips or module with the pin to check, a test log with report and spreadsheet, and setup backup. It recognizes the Bank Adapter, the 40-BIT PORT (72-pin modules) and the SRAM tester by itself. For the classic SIMCHECK / SIMCHECK PLUS with firmware 2.54; **it is not for the SIMCHECK II**. It starts in Portuguese or English, following the system language, and includes three demos that run without the unit. Instructions in [programa_pc](programa_pc/README_simcheck_link_en_v1.06.md).
+The SIMCHECK screen on your PC, remote keys, a drawing of the chips or module with the pin to check, a test log with report and spreadsheet, and setup backup. It recognizes the Bank Adapter, the 40-BIT PORT (72-pin modules) and the SRAM tester by itself. For the classic SIMCHECK / SIMCHECK PLUS with firmware 2.54; For the **SIMCHECK II** there is an [experimental tab](programa_pc/SIMCHECK_II_protocol_v1.01.md), never tested on a unit. It starts in Portuguese or English, following the system language, and includes three demos that run without the unit. Instructions in [programa_pc](programa_pc/README_simcheck_link_en_v1.07.md).
 
 ![SIMCHECK Link with a 72-pin module](docs/figuras/simcheck_link_en_v1.03.png)
 
 ### ROM 2.55 and reading/writing memories
 
-The [Tabajara ROM](rom_tabajara/README_rom_en_v1.02.md) is a patch on 2.54 that adds a serial monitor. With it, SIMCHECK Link 1.06 gains a **Read and write** tab: NVRAM, clock chips, EEPROM, FRAM and SRAM in the SRAM tester socket (the status of each chip is in the [program README](programa_pc/README_simcheck_link_en_v1.06.md)). **On the standby screen the unit tests and erases whatever chip is in the socket**: follow the program's prompts.
+The [Tabajara ROM](rom_tabajara/README_rom_en_v1.02.md) is a patch on 2.54 that adds a serial monitor. With it, SIMCHECK Link 1.07 gains a **Read and write** tab: NVRAM, clock chips, EEPROM, FRAM and SRAM in the SRAM tester socket (the status of each chip is in the [program README](programa_pc/README_simcheck_link_en_v1.07.md)). **On the standby screen the unit tests and erases whatever chip is in the socket**: follow the program's prompts.
 
 Photos of the inside of the unit, the original adapters and the first home-made ones are in the Portuguese section above.
 
