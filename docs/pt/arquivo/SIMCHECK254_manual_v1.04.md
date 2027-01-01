@@ -1,6 +1,6 @@
 # SIMCHECK 2.54 - Manual de funções e periféricos (v1.04)
 
-*[English version](../en/SIMCHECK254_manual_en_v1.04.md)*
+*[English version](../../en/arquivo/SIMCHECK254_manual_en_v1.04.md)*
 
 Análise de uma EPROM do SIMCHECK com firmware 2.54 (65.536 bytes, md5 `fe029bedc1bc7f9c304a8c39dcd44d08`), cruzada com o manual original do SIMCHECK/SIMCHECK PLUS.
 
@@ -132,11 +132,11 @@ O firmware carrega 8 caracteres próprios na CGRAM (`LCD_CarregaCGRAM`, 64 bytes
 
 **Conjunto A (C025h)** - barra de progresso, seta e visto:
 
-![conjunto A](../figuras/cgram_A_v1.01.png)
+![conjunto A](../../figuras/cgram_A_v1.01.png)
 
 **Conjunto B (C065h)** - "relógio/temporizador" girando, setas e visto:
 
-![conjunto B](../figuras/cgram_B_v1.01.png)
+![conjunto B](../../figuras/cgram_B_v1.01.png)
 
 O manual chama a animação de teste de "graphic display". Os rótulos embaixo de cada desenho são meus.
 

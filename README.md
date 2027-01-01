@@ -28,12 +28,12 @@ Todo adaptador fala com o SIMCHECK por um único pino extra do conector:
 
 | Pasta | Conteúdo | Situação |
 |---|---|---|
-| [docs/pt](docs/pt) | [Manual do firmware 2.54](docs/pt/SIMCHECK254_manual_v1.04.md) e [guia dos adaptadores](docs/pt/ADAPTADORES_SIMCHECK_v1.03.md), em .md e PDF | em português e inglês |
+| [docs/pt](docs/pt) | [Manual do firmware 2.54](docs/pt/SIMCHECK254_manual_v1.05.md) e [guia dos adaptadores](docs/pt/ADAPTADORES_SIMCHECK_v1.04.md), em .md e PDF | em português e inglês |
 | [bank_adapter/original](bank_adapter/original) | esquema do Bank Adapter original, redesenhado | alguns contatos dos relés ainda por medir |
 | [bank_adapter/novo_dip16](bank_adapter/novo_dip16) | versão nova, com relés comuns em soquete DIP-16 (KiCad) | simulada; **não roteada nem montada** |
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulador que roda a ROM contra a netlist do KiCad | funcionando |
 | [adaptador_1e4bits](adaptador_1e4bits) | adaptador DIP de 1 e 4 bits, convertido do Eagle para o KiCad | roteado; ainda não fabricado nesta versão |
-| [rom_teste](rom_teste) | fonte de uma ROM com 6 testes de bancada no lugar da DEMO | testada só em emulação |
+| [rom_teste](rom_teste) | [patch IPS](rom_teste/simcheck254_teste_v1.01.ips) e fonte de uma ROM com 6 testes de bancada no lugar da DEMO | testada só em emulação |
 | [desmontagem](desmontagem) | ferramentas que criam a listagem comentada a partir do seu dump | funcionando |
 
 ### Bank Adapter novo
@@ -52,7 +52,7 @@ A v1.02 corrige o soquete XU2 (1Mx1, 18 pinos): no desenho de 2018 o pino 16 est
 
 O firmware pertence à INNOVENTIONS e **não está aqui**. Você precisa do dump da sua própria EPROM 2.54 (64 KB, md5 `fe029bedc1bc7f9c304a8c39dcd44d08`).
 
-**ROM de teste** (Python 3 e GNU binutils x86). O resultado deve ter md5 `1cd28d0587974648f3c4bd74babb2685`:
+**ROM de teste.** O jeito mais fácil é aplicar o patch [simcheck254_teste_v1.01.ips](rom_teste/simcheck254_teste_v1.01.ips) numa cópia do seu dump, com um programa como o Lunar IPS ou o Floating IPS. O resultado deve ter md5 `1cd28d0587974648f3c4bd74babb2685`. Para compilar a fonte (Python 3 e GNU binutils x86):
 
 ```
 bash rom_teste/fonte/compila.sh sua_rom.bin simcheck254_teste.bin
@@ -104,12 +104,12 @@ Every adapter talks to SIMCHECK through a single extra pin on the connector:
 
 | Folder | Contents | Status |
 |---|---|---|
-| [docs/en](docs/en) | [Firmware 2.54 manual](docs/en/SIMCHECK254_manual_en_v1.04.md) and [adapter guide](docs/en/SIMCHECK_ADAPTERS_en_v1.03.md), as .md and PDF | in Portuguese and English |
+| [docs/en](docs/en) | [Firmware 2.54 manual](docs/en/SIMCHECK254_manual_en_v1.05.md) and [adapter guide](docs/en/SIMCHECK_ADAPTERS_en_v1.04.md), as .md and PDF | in Portuguese and English |
 | [bank_adapter/original](bank_adapter/original) | redrawn schematic of the original Bank Adapter (English PDF: `_en`) | some relay contacts still to be measured |
 | [bank_adapter/novo_dip16](bank_adapter/novo_dip16) | new version with common relays in DIP-16 sockets (KiCad) | simulated; **not routed, not built** |
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulator that runs the ROM against the KiCad netlist | working |
 | [adaptador_1e4bits](adaptador_1e4bits) | 1-bit / 4-bit DIP adapter, converted from Eagle to KiCad | routed; this version not manufactured yet |
-| [rom_teste](rom_teste) | source of a ROM with 6 bench tests in place of the DEMO | tested in emulation only |
+| [rom_teste](rom_teste) | [IPS patch](rom_teste/simcheck254_teste_v1.01.ips) and source of a ROM with 6 bench tests in place of the DEMO | tested in emulation only |
 | [desmontagem](desmontagem) | tools that create the commented listing from your dump | working |
 
 ### New Bank Adapter
@@ -124,7 +124,7 @@ v1.02 fixes socket XU2 (18-pin 1Mx1): the 2018 design had pin 16 on GND and /CAS
 
 The firmware belongs to INNOVENTIONS and **is not included**. You need a dump of your own 2.54 EPROM (64 KB, md5 `fe029bedc1bc7f9c304a8c39dcd44d08`).
 
-**Test ROM** (Python 3 and GNU binutils for x86). The result should have md5 `1cd28d0587974648f3c4bd74babb2685`:
+**Test ROM.** The easiest way is to apply the patch [simcheck254_teste_v1.01.ips](rom_teste/simcheck254_teste_v1.01.ips) to a copy of your dump, with a program such as Lunar IPS or Floating IPS. The result should have md5 `1cd28d0587974648f3c4bd74babb2685`. To build it from source (Python 3 and GNU binutils for x86):
 
 ```
 bash rom_teste/fonte/compila.sh your_rom.bin simcheck254_test.bin
