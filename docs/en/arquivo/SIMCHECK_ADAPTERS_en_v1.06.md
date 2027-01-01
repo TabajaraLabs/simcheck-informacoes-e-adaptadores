@@ -1,6 +1,6 @@
 # SIMCHECK: how the adapters work (v1.06, 1 January 2027)
 
-*[Versão em português](../pt/ADAPTADORES_SIMCHECK_v1.06.md)*
+*[Versão em português](../../pt/arquivo/ADAPTADORES_SIMCHECK_v1.06.md)*
 
 Certainty of each item: **[ROM]** read in the ROM 2.54 code; **[PHOTO]** traces seen in photos; **[MEAS]** measured on the bench; **[MAN]** manual; **[INF]** my inference, still to be checked.
 
@@ -42,7 +42,7 @@ When the adapter has to change its configuration, the ROM (routine E9D1h) puts a
 
 ## 2. Bank Adapter
 
-![Original Bank Adapter](../figuras/foto_bank_adapter_frente.jpg)
+![Original Bank Adapter](../../figuras/foto_bank_adapter_frente.jpg)
 
 ### 2.1 Why so many relays
 
@@ -61,7 +61,7 @@ E8 and D2 use two contacts each, K2 and K3 [INF: to share the current].
 
 ### 2.2 The circuit, part by part
 
-![control section](../figuras/foto_bank_adapter_controle.jpg)
+![control section](../../figuras/foto_bank_adapter_controle.jpg)
 
 | Part | Function | Certainty |
 |---|---|---|
@@ -89,7 +89,7 @@ On the board in the photos, a drop of solder joined the lower legs of R2 and R3.
 
 ### 2.5 The capacitors with jumpers
 
-![back side with the capacitors](../figuras/foto_bank_adapter_verso.jpg)
+![back side with the capacitors](../../figuras/foto_bank_adapter_verso.jpg)
 
 The five assemblies on the back are filters for old, noise-sensitive chips [MAN]. The manual says to disconnect them for modern chips. Likely reason [INF]: the filtered hole is E8, which becomes an address with 1M/4M chips, and a capacitor there would ruin the signal.
 
@@ -198,13 +198,13 @@ In the menu: F1 enters, F2 goes to the next one, ESC goes back. In all tests exc
 
 Folder `bank_adapter/novo`. Same logic and same outline as the original.
 
-![3D view of the board](../figuras/placa_bank_adapter_3d_v1.03.png)
+![3D view of the board](../../figuras/placa_bank_adapter_3d_v1.03.png)
 
-![board drawing](../figuras/placa_bank_adapter_v1.03.png)
+![board drawing](../../figuras/placa_bank_adapter_v1.03.png)
 
 Bottom side, with the texts in copper:
 
-![bottom of the board](../figuras/placa_bank_adapter_verso_v1.03.png)
+![bottom of the board](../../figuras/placa_bank_adapter_verso_v1.03.png)
 
 | Qty | Part |
 |---|---|
@@ -250,11 +250,11 @@ The original ROM was run against the **netlist exported from KiCad**, with relay
 
 Folder `adaptador_1e4bits`. It tests one chip at a time and is wiring only: four sockets, one resistor and one switch. The design dates from 2018, was made in Eagle, and was converted to KiCad with the same positions. In v1.03 the board was rerouted with an autorouter (Freerouting), with a GND pour on both sides. The 2018 routing, with XU2 already fixed, is v1.02, in `arquivo`.
 
-![1-bit / 4-bit adapter](../figuras/placa_1e4bits_3d_v1.03.png)
+![1-bit / 4-bit adapter](../../figuras/placa_1e4bits_3d_v1.03.png)
 
 Bottom side, with the texts in copper:
 
-![bottom of the adapter](../figuras/placa_1e4bits_verso_v1.03.png)
+![bottom of the adapter](../../figuras/placa_1e4bits_verso_v1.03.png)
 
 | Socket | Chip | Switch |
 |---|---|---|

@@ -28,7 +28,7 @@ Todo adaptador fala com o SIMCHECK por um único pino extra do conector:
 
 | Pasta | Conteúdo | Situação |
 |---|---|---|
-| [docs/pt](docs/pt) | [Manual do firmware 2.54](docs/pt/SIMCHECK254_manual_v1.05.md) e [guia dos adaptadores](docs/pt/ADAPTADORES_SIMCHECK_v1.06.md), em .md e PDF | em português e inglês |
+| [docs/pt](docs/pt) | [Manual do firmware 2.54](docs/pt/SIMCHECK254_manual_v1.05.md) e [guia dos adaptadores](docs/pt/ADAPTADORES_SIMCHECK_v1.07.md), em .md e PDF | em português e inglês |
 | [bank_adapter/original](bank_adapter/original) | esquema do Bank Adapter original, redesenhado | alguns contatos dos relés ainda por medir |
 | [bank_adapter/novo](bank_adapter/novo) | versão nova, com relés comuns em soquete DIP-16 (KiCad) | roteada e simulada; **ainda não fabricada nem montada** |
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulador que roda a ROM contra a netlist do KiCad | funcionando |
@@ -114,7 +114,7 @@ Every adapter talks to SIMCHECK through a single extra pin on the connector:
 
 | Folder | Contents | Status |
 |---|---|---|
-| [docs/en](docs/en) | [Firmware 2.54 manual](docs/en/SIMCHECK254_manual_en_v1.05.md) and [adapter guide](docs/en/SIMCHECK_ADAPTERS_en_v1.06.md), as .md and PDF | in Portuguese and English |
+| [docs/en](docs/en) | [Firmware 2.54 manual](docs/en/SIMCHECK254_manual_en_v1.05.md) and [adapter guide](docs/en/SIMCHECK_ADAPTERS_en_v1.07.md), as .md and PDF | in Portuguese and English |
 | [bank_adapter/original](bank_adapter/original) | redrawn schematic of the original Bank Adapter (English PDF: `_en`) | some relay contacts still to be measured |
 | [bank_adapter/novo](bank_adapter/novo) | new version with common relays in DIP-16 sockets (KiCad) | routed and simulated; **not manufactured or built yet** |
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulator that runs the ROM against the KiCad netlist | working |

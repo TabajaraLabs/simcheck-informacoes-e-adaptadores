@@ -1,6 +1,6 @@
-# SIMCHECK: como funcionam os adaptadores (v1.06, 01/01/2027)
+# SIMCHECK: como funcionam os adaptadores (v1.07, 01/01/2027)
 
-*[English version](../en/SIMCHECK_ADAPTERS_en_v1.06.md)*
+*[English version](../en/SIMCHECK_ADAPTERS_en_v1.07.md)*
 
 Certeza de cada informação: **[ROM]** lido no código da ROM 2.54; **[FOTO]** trilhas nas fotos; **[MED]** medido na bancada; **[MAN]** manual; **[INF]** dedução minha, falta conferir.
 
@@ -235,3 +235,38 @@ Verso, com os textos no cobre:
 - **XU2 corrigido na v1.02:** o desenho de 2018 tinha o pino 16 no GND e o /CAS no pino 4, e assim um 1Mx1 não funciona. Agora o **/CAS está no pino 16 e o pino 4 fica livre**. Quem montou a placa de 2018 deve fazer a mesma mudança com corte de trilha e fio. A v1.01 está em `arquivo`.
 - **Mudança em relação ao Eagle:** os furos dos soquetes passaram de 0,81 para 1,016 mm, o mesmo da barra de pinos, para aceitar soquetes ZIF.
 - **Conferência:** fora a correção do XU2, as ligações são iguais às do Eagle. Esquema e placa batem nos 109 pinos, e o DRC não tem erros nem ligações faltando, só avisos de serigrafia e de biblioteca. A v1.03 ainda não foi fabricada.
+
+## 8. 40-BIT PORT: conector de 90 pinos (J3)
+
+O 40-BIT PORT (INN-8484) é o acessório que transforma o SIMCHECK em SIMCHECK PLUS e testa SIMM de 72 pinos. O conector J3 tem duas fileiras: ímpares de um lado, pares do outro.
+
+| Pino | Sinal | Pino | Sinal | | Pino | Sinal | Pino | Sinal |
+|---|---|---|---|---|---|---|---|---|
+| 1 | `+5` | 2 | `WE_1` | | 47 | `DQ19` | 48 | `DQ20` |
+| 3 | `X36/-X40` | 4 | `WE_3` | | 49 | `GND` | 50 | `-CAS0` |
+| 5 | `NC1` | 6 | `NC2` | | 51 | `A10_CAS2` | 52 | `A11_CAS3` |
+| 7 | `GND` | 8 | `DQ0` | | 53 | `-CAS1` | 54 | `-RAS0` |
+| 9 | `DQ1` | 10 | `DQ2` | | 55 | `-RAS1` | 56 | `DQ21` |
+| 11 | `DQ3` | 12 | `DQ4` | | 57 | `-WA` | 58 | `VSS/NC` |
+| 13 | `DQ5` | 14 | `DQ6` | | 59 | `DQ22` | 60 | `DQ23` |
+| 15 | `DQ7` | 16 | `VDD` | | 61 | `DQ24` | 62 | `DQ25` |
+| 17 | `-CASP` | 18 | `A0` | | 63 | `DQ26` | 64 | `DQ27` |
+| 19 | `A1` | 20 | `A2` | | 65 | `DQ28` | 66 | `DQ29` |
+| 21 | `A3` | 22 | `A4` | | 67 | `DQ30` | 68 | `DQ31` |
+| 23 | `A5` | 24 | `A6` | | 69 | `VDD` | 70 | `DQ32` |
+| 25 | `OE_A10` | 26 | `DQ8` | | 71 | `DQ33` | 72 | `DQ34` |
+| 27 | `DQ9` | 28 | `DQ10` | | 73 | `DQ35` | 74 | `DQ36` |
+| 29 | `DQ11` | 30 | `DQ12` | | 75 | `DQ37` | 76 | `DQ38` |
+| 31 | `DQ13` | 32 | `DQ14` | | 77 | `PRD1` | 78 | `PRD2` |
+| 33 | `DQ15` | 34 | `A7` | | 79 | `PRD3` | 80 | `PRD4` |
+| 35 | `DQ16` | 36 | `VDD` | | 81 | `DQ39` | 82 | `GND` |
+| 37 | `A8` | 38 | `A9` | | 83 | `AUX1` | 84 | `A10` |
+| 39 | `-RAS3` | 40 | `-RAS2` | | 85 | `AUX2` | 86 | `A11` |
+| 41 | `DQ17` | 42 | `DQ18` | | 87 | `WE_4` | 88 | `WE_5` |
+| 43 | `GND` | 44 | `VDD` | | 89 | `WE_2` | 90 | `+5` |
+| 45 | `GND` | 46 | `VDD` | |  |  |  |  |
+
+- **Nomes:** `-` na frente quer dizer ativo em nível baixo. São os 40 bits de dados (DQ0 a DQ39), 12 linhas de endereço, quatro -RAS, quatro -CAS e o -CASP.
+- **Pinos com duas funções:** 51 (`A10` ou `-CAS2`), 52 (`A11` ou `-CAS3`), 25 (`-OE` ou `A10`) e 3 (módulo x36 ou x40). [INF, pelo nome]
+- **PRD1 a PRD4:** os pinos de detecção de presença do SIMM de 72 pinos.
+- **Origem:** pinagem passada pela INNOVENTIONS ao autor. Confira com o multímetro antes de ligar qualquer coisa.
