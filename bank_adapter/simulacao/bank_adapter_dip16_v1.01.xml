@@ -1,0 +1,1695 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>bank_adapter_dip16_v1.01.kicad_sch</source>
+    <date>2026-12-31T18:15:36</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>SIMCHECK BANK ADAPTER - versao nova, reles DIP-16</title>
+        <company/>
+        <rev>1.01</rev>
+        <date>2026-12-31</date>
+        <source>bank_adapter_dip16_v1.01.kicad_sch</source>
+        <comment number="1" value="Compativel com a ROM 2.54 do SIMCHECK"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="BIT1">
+      <value>ZIF 20</value>
+      <footprint>Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</footprint>
+      <fields>
+        <field name="Footprint">Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="ZIF20" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2520ce3d-3de1-4e72-833f-6407f5f897a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="BIT2">
+      <value>ZIF 20</value>
+      <footprint>Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</footprint>
+      <fields>
+        <field name="Footprint">Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="ZIF20" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a051f02-6d98-4989-a827-2275ec77e5f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="BIT3">
+      <value>ZIF 20</value>
+      <footprint>Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</footprint>
+      <fields>
+        <field name="Footprint">Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="ZIF20" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>901d30fb-fd64-4c58-b75d-16660e83f550</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="BIT4">
+      <value>ZIF 20</value>
+      <footprint>Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</footprint>
+      <fields>
+        <field name="Footprint">Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="ZIF20" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d74405be-10d4-451a-b595-7b815a63a992</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="BIT5">
+      <value>ZIF 20</value>
+      <footprint>Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</footprint>
+      <fields>
+        <field name="Footprint">Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="ZIF20" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d675550-d3a8-4edf-8a06-4e3920a8dffc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="BIT6">
+      <value>ZIF 20</value>
+      <footprint>Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</footprint>
+      <fields>
+        <field name="Footprint">Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="ZIF20" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>09bc13b3-eda0-4570-af6d-4aa7d26bde30</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="BIT7">
+      <value>ZIF 20</value>
+      <footprint>Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</footprint>
+      <fields>
+        <field name="Footprint">Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="ZIF20" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f469728-e3fa-4bdc-98ce-3f2863b9e2be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="BIT8">
+      <value>ZIF 20</value>
+      <footprint>Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</footprint>
+      <fields>
+        <field name="Footprint">Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="ZIF20" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7079e8c3-84a9-4d78-8f45-61a43f7e14be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="BIT9">
+      <value>ZIF 20</value>
+      <footprint>Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</footprint>
+      <fields>
+        <field name="Footprint">Socket:DIP_Socket-20_W4.3mm_W5.08mm_W7.62mm_W10.16mm_W10.9mm_3M_220-3342-00-0602J</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="ZIF20" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85db8713-a949-4894-ba02-723f9b4215c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>100 nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f86cb2e6-fe65-438b-ba7b-9ed7001863bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10 uF</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f8d9e77-b268-4db6-94be-eedba4ec7412</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100 nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6bd3a65b-7b57-4e3c-8ac0-d7ddffa9c7ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100 nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e139e193-2df5-4dfc-ad61-8fd70be9e70a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100 nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9044c43b-9f7d-48a4-9df5-f844fab724c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100 nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f25f6dc-3088-4309-9fa1-f814e17e6cb2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100 nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b9747958-6898-4b1c-88d3-da878e36e6f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100 nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c2fbedf6-4a34-48cd-bcb6-9a825223bfcb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100 nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34938e83-568d-44e0-8ee3-75effbc34fcf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100 nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a270ad5e-b4e9-43ff-a388-6cea45ff4995</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100 nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>295b8ddb-b17f-4147-9e6e-a13496404acf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>1N5817</value>
+      <footprint>Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="D" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d9fd13e-c7c0-47e4-bc71-0c41413ad322</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>1N4148</value>
+      <footprint>Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="D" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85136037-d734-44f3-abb1-afb9e0c6355f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>1N4148</value>
+      <footprint>Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="D" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77e7995f-5321-49da-b24d-ce2cde0beac6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>SIP 32 pinos</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x32_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x32_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="SIP32" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2fe633fb-be26-4562-a369-f4e42c076056</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K1">
+      <value>bobina</value>
+      <footprint>Package_DIP:DIP-16_W7.62mm_Socket</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-16_W7.62mm_Socket</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="RELE" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>86ad0c34-8366-4b93-ba89-83d700d84adb 8fd450e9-e901-4ceb-9b7b-4bc89885026c 1dc8eb0c-af5c-4a66-8c73-8b57f61323d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="13"/>
+            <pin num="11"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K2">
+      <value>bobina</value>
+      <footprint>Package_DIP:DIP-16_W7.62mm_Socket</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-16_W7.62mm_Socket</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="RELE" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f70acbe-3163-4868-9dba-4c6f27963340 47e8aa05-6740-4446-b258-3c0d3891106d 30a218b0-a11c-4340-9be6-8cc4072fa7ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="13"/>
+            <pin num="11"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K3">
+      <value>bobina</value>
+      <footprint>Package_DIP:DIP-16_W7.62mm_Socket</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-16_W7.62mm_Socket</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="RELE" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4793090-86d7-4c6f-9357-f02422d7c2e1 8f37a3b4-8098-49fd-92d2-2f721885c41a 318d4df0-9d2b-4602-9b3a-2019eb8128a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="13"/>
+            <pin num="11"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K4">
+      <value>bobina</value>
+      <footprint>Package_DIP:DIP-16_W7.62mm_Socket</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-16_W7.62mm_Socket</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="RELE" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b36009e7-7aa5-4668-8b44-8786aecb6647 685dfa63-4460-4f97-9469-580885f012cd 6066b53c-93a9-4dc1-bd03-4e9287eaaab6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="13"/>
+            <pin num="11"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LED1">
+      <value>ON (ambar)</value>
+      <footprint>LED_THT:LED_D5.0mm</footprint>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D5.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="LED" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd23341e-274d-4646-af95-3e06f7f0b257</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcc40e95-82c3-4ce1-9470-ad14549ab86b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cac993ff-f2e6-4f75-abd5-8ef0ab0b303c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>330</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68590257-44cf-47ba-b21e-c97da6bc15b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e95d8ce-cbfe-4696-8ade-8f19f23fa561</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b165c756-3bdf-410e-96bf-d47a99ae912a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T1">
+      <value>BC337</value>
+      <footprint>Package_TO_SOT_THT:TO-92_Inline_Wide</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline_Wide</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="NPN" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>971a794e-7e84-4939-81e1-364643380e6e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T2">
+      <value>BC337</value>
+      <footprint>Package_TO_SOT_THT:TO-92_Inline_Wide</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline_Wide</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="NPN" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>546da341-cf6d-49e4-ad1a-0f5b11d73c7b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>74HC74</value>
+      <footprint>Package_DIP:DIP-14_W7.62mm_Socket</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-14_W7.62mm_Socket</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BA" part="74HC74" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="bank_adapter_dip16_v1.01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0d55ae2-00de-4f4d-ab12-eab5fe166bfe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="12"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="13"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="14"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="BA" part="74HC74">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74HC74</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1/CLR" type="passive"/>
+        <pin num="2" name="1D" type="passive"/>
+        <pin num="3" name="1CLK" type="passive"/>
+        <pin num="4" name="1/PRE" type="passive"/>
+        <pin num="5" name="1Q" type="passive"/>
+        <pin num="6" name="1/Q" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+        <pin num="8" name="2/Q" type="passive"/>
+        <pin num="9" name="2Q" type="passive"/>
+        <pin num="10" name="2/PRE" type="passive"/>
+        <pin num="11" name="2CLK" type="passive"/>
+        <pin num="12" name="2D" type="passive"/>
+        <pin num="13" name="2/CLR" type="passive"/>
+        <pin num="14" name="VCC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BA" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BA" part="D">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BA" part="LED">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BA" part="NPN">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">NPN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="C" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="E" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BA" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BA" part="RELE">
+      <fields>
+        <field name="Reference">K</field>
+        <field name="Value">RELE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="4" name="COM" type="passive"/>
+        <pin num="6" name="NF" type="passive"/>
+        <pin num="8" name="NA" type="passive"/>
+        <pin num="9" name="NA" type="passive"/>
+        <pin num="11" name="NF" type="passive"/>
+        <pin num="13" name="COM" type="passive"/>
+        <pin num="16" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BA" part="SIP32">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">SIP32</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="passive"/>
+        <pin num="2" name="/CAS" type="passive"/>
+        <pin num="3" name="DQ0" type="passive"/>
+        <pin num="4" name="A0" type="passive"/>
+        <pin num="5" name="A1" type="passive"/>
+        <pin num="6" name="DQ1" type="passive"/>
+        <pin num="7" name="A2" type="passive"/>
+        <pin num="8" name="A3" type="passive"/>
+        <pin num="9" name="GND" type="passive"/>
+        <pin num="10" name="DQ2" type="passive"/>
+        <pin num="11" name="A4" type="passive"/>
+        <pin num="12" name="A5" type="passive"/>
+        <pin num="13" name="DQ3" type="passive"/>
+        <pin num="14" name="A6" type="passive"/>
+        <pin num="15" name="A7" type="passive"/>
+        <pin num="16" name="DQ4" type="passive"/>
+        <pin num="17" name="A8" type="passive"/>
+        <pin num="18" name="A9" type="passive"/>
+        <pin num="19" name="A10" type="passive"/>
+        <pin num="20" name="DQ5" type="passive"/>
+        <pin num="21" name="/W" type="passive"/>
+        <pin num="22" name="GND" type="passive"/>
+        <pin num="23" name="DQ6" type="passive"/>
+        <pin num="24" name="A11" type="passive"/>
+        <pin num="25" name="DQ7" type="passive"/>
+        <pin num="26" name="QP" type="passive"/>
+        <pin num="27" name="/RAS" type="passive"/>
+        <pin num="28" name="/CASP" type="passive"/>
+        <pin num="29" name="DP" type="passive"/>
+        <pin num="30" name="VCC" type="passive"/>
+        <pin num="31" name="AUX1" type="passive"/>
+        <pin num="32" name="VCC2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BA" part="ZIF20">
+      <fields>
+        <field name="Reference">XU</field>
+        <field name="Value">ZIF20</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="E1" type="passive"/>
+        <pin num="2" name="E2" type="passive"/>
+        <pin num="3" name="E3" type="passive"/>
+        <pin num="4" name="E4" type="passive"/>
+        <pin num="5" name="E5" type="passive"/>
+        <pin num="6" name="E6" type="passive"/>
+        <pin num="7" name="E7" type="passive"/>
+        <pin num="8" name="E8" type="passive"/>
+        <pin num="9" name="E9" type="passive"/>
+        <pin num="10" name="E10" type="passive"/>
+        <pin num="11" name="D10" type="passive"/>
+        <pin num="12" name="D9" type="passive"/>
+        <pin num="13" name="D8" type="passive"/>
+        <pin num="14" name="D7" type="passive"/>
+        <pin num="15" name="D6" type="passive"/>
+        <pin num="16" name="D5" type="passive"/>
+        <pin num="17" name="D4" type="passive"/>
+        <pin num="18" name="D3" type="passive"/>
+        <pin num="19" name="D2" type="passive"/>
+        <pin num="20" name="D1" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries/>
+  <nets>
+    <net code="1" name="/CAS" class="Default">
+      <node ref="J1" pin="2" pinfunction="/CAS_2" pintype="passive"/>
+      <node ref="K1" pin="9" pinfunction="NA_9" pintype="passive"/>
+      <node ref="K2" pin="11" pinfunction="NF_11" pintype="passive"/>
+      <node ref="K3" pin="11" pinfunction="NF_11" pintype="passive"/>
+    </net>
+    <net code="2" name="/CASP" class="Default">
+      <node ref="J1" pin="28" pinfunction="/CASP_28" pintype="passive"/>
+    </net>
+    <net code="3" name="/RAS" class="Default">
+      <node ref="BIT1" pin="4" pinfunction="E4_4" pintype="passive"/>
+      <node ref="BIT2" pin="4" pinfunction="E4_4" pintype="passive"/>
+      <node ref="BIT3" pin="4" pinfunction="E4_4" pintype="passive"/>
+      <node ref="BIT4" pin="4" pinfunction="E4_4" pintype="passive"/>
+      <node ref="BIT5" pin="4" pinfunction="E4_4" pintype="passive"/>
+      <node ref="BIT6" pin="4" pinfunction="E4_4" pintype="passive"/>
+      <node ref="BIT7" pin="4" pinfunction="E4_4" pintype="passive"/>
+      <node ref="BIT8" pin="4" pinfunction="E4_4" pintype="passive"/>
+      <node ref="BIT9" pin="4" pinfunction="E4_4" pintype="passive"/>
+      <node ref="J1" pin="27" pinfunction="/RAS_27" pintype="passive"/>
+    </net>
+    <net code="4" name="/W" class="Default">
+      <node ref="BIT1" pin="3" pinfunction="E3_3" pintype="passive"/>
+      <node ref="BIT2" pin="3" pinfunction="E3_3" pintype="passive"/>
+      <node ref="BIT3" pin="3" pinfunction="E3_3" pintype="passive"/>
+      <node ref="BIT4" pin="3" pinfunction="E3_3" pintype="passive"/>
+      <node ref="BIT5" pin="3" pinfunction="E3_3" pintype="passive"/>
+      <node ref="BIT6" pin="3" pinfunction="E3_3" pintype="passive"/>
+      <node ref="BIT7" pin="3" pinfunction="E3_3" pintype="passive"/>
+      <node ref="BIT8" pin="3" pinfunction="E3_3" pintype="passive"/>
+      <node ref="BIT9" pin="3" pinfunction="E3_3" pintype="passive"/>
+      <node ref="J1" pin="21" pinfunction="/W_21" pintype="passive"/>
+    </net>
+    <net code="5" name="A0" class="Default">
+      <node ref="J1" pin="4" pinfunction="A0_4" pintype="passive"/>
+      <node ref="K1" pin="6" pinfunction="NF_6" pintype="passive"/>
+      <node ref="K2" pin="8" pinfunction="NA_8" pintype="passive"/>
+      <node ref="K3" pin="8" pinfunction="NA_8" pintype="passive"/>
+    </net>
+    <net code="6" name="A1" class="Default">
+      <node ref="BIT1" pin="7" pinfunction="E7_7" pintype="passive"/>
+      <node ref="BIT2" pin="7" pinfunction="E7_7" pintype="passive"/>
+      <node ref="BIT3" pin="7" pinfunction="E7_7" pintype="passive"/>
+      <node ref="BIT4" pin="7" pinfunction="E7_7" pintype="passive"/>
+      <node ref="BIT5" pin="7" pinfunction="E7_7" pintype="passive"/>
+      <node ref="BIT6" pin="7" pinfunction="E7_7" pintype="passive"/>
+      <node ref="BIT7" pin="7" pinfunction="E7_7" pintype="passive"/>
+      <node ref="BIT8" pin="7" pinfunction="E7_7" pintype="passive"/>
+      <node ref="BIT9" pin="7" pinfunction="E7_7" pintype="passive"/>
+      <node ref="J1" pin="5" pinfunction="A1_5" pintype="passive"/>
+    </net>
+    <net code="7" name="A2" class="Default">
+      <node ref="BIT1" pin="6" pinfunction="E6_6" pintype="passive"/>
+      <node ref="BIT2" pin="6" pinfunction="E6_6" pintype="passive"/>
+      <node ref="BIT3" pin="6" pinfunction="E6_6" pintype="passive"/>
+      <node ref="BIT4" pin="6" pinfunction="E6_6" pintype="passive"/>
+      <node ref="BIT5" pin="6" pinfunction="E6_6" pintype="passive"/>
+      <node ref="BIT6" pin="6" pinfunction="E6_6" pintype="passive"/>
+      <node ref="BIT7" pin="6" pinfunction="E6_6" pintype="passive"/>
+      <node ref="BIT8" pin="6" pinfunction="E6_6" pintype="passive"/>
+      <node ref="BIT9" pin="6" pinfunction="E6_6" pintype="passive"/>
+      <node ref="J1" pin="7" pinfunction="A2_7" pintype="passive"/>
+    </net>
+    <net code="8" name="A3" class="Default">
+      <node ref="BIT1" pin="13" pinfunction="D8_13" pintype="passive"/>
+      <node ref="BIT2" pin="13" pinfunction="D8_13" pintype="passive"/>
+      <node ref="BIT3" pin="13" pinfunction="D8_13" pintype="passive"/>
+      <node ref="BIT4" pin="13" pinfunction="D8_13" pintype="passive"/>
+      <node ref="BIT5" pin="13" pinfunction="D8_13" pintype="passive"/>
+      <node ref="BIT6" pin="13" pinfunction="D8_13" pintype="passive"/>
+      <node ref="BIT7" pin="13" pinfunction="D8_13" pintype="passive"/>
+      <node ref="BIT8" pin="13" pinfunction="D8_13" pintype="passive"/>
+      <node ref="BIT9" pin="13" pinfunction="D8_13" pintype="passive"/>
+      <node ref="J1" pin="8" pinfunction="A3_8" pintype="passive"/>
+    </net>
+    <net code="9" name="A4" class="Default">
+      <node ref="BIT1" pin="15" pinfunction="D6_15" pintype="passive"/>
+      <node ref="BIT2" pin="15" pinfunction="D6_15" pintype="passive"/>
+      <node ref="BIT3" pin="15" pinfunction="D6_15" pintype="passive"/>
+      <node ref="BIT4" pin="15" pinfunction="D6_15" pintype="passive"/>
+      <node ref="BIT5" pin="15" pinfunction="D6_15" pintype="passive"/>
+      <node ref="BIT6" pin="15" pinfunction="D6_15" pintype="passive"/>
+      <node ref="BIT7" pin="15" pinfunction="D6_15" pintype="passive"/>
+      <node ref="BIT8" pin="15" pinfunction="D6_15" pintype="passive"/>
+      <node ref="BIT9" pin="15" pinfunction="D6_15" pintype="passive"/>
+      <node ref="J1" pin="11" pinfunction="A4_11" pintype="passive"/>
+    </net>
+    <net code="10" name="A5" class="Default">
+      <node ref="BIT1" pin="14" pinfunction="D7_14" pintype="passive"/>
+      <node ref="BIT2" pin="14" pinfunction="D7_14" pintype="passive"/>
+      <node ref="BIT3" pin="14" pinfunction="D7_14" pintype="passive"/>
+      <node ref="BIT4" pin="14" pinfunction="D7_14" pintype="passive"/>
+      <node ref="BIT5" pin="14" pinfunction="D7_14" pintype="passive"/>
+      <node ref="BIT6" pin="14" pinfunction="D7_14" pintype="passive"/>
+      <node ref="BIT7" pin="14" pinfunction="D7_14" pintype="passive"/>
+      <node ref="BIT8" pin="14" pinfunction="D7_14" pintype="passive"/>
+      <node ref="BIT9" pin="14" pinfunction="D7_14" pintype="passive"/>
+      <node ref="J1" pin="12" pinfunction="A5_12" pintype="passive"/>
+    </net>
+    <net code="11" name="A6" class="Default">
+      <node ref="BIT1" pin="9" pinfunction="E9_9" pintype="passive"/>
+      <node ref="BIT2" pin="9" pinfunction="E9_9" pintype="passive"/>
+      <node ref="BIT3" pin="9" pinfunction="E9_9" pintype="passive"/>
+      <node ref="BIT4" pin="9" pinfunction="E9_9" pintype="passive"/>
+      <node ref="BIT5" pin="9" pinfunction="E9_9" pintype="passive"/>
+      <node ref="BIT6" pin="9" pinfunction="E9_9" pintype="passive"/>
+      <node ref="BIT7" pin="9" pinfunction="E9_9" pintype="passive"/>
+      <node ref="BIT8" pin="9" pinfunction="E9_9" pintype="passive"/>
+      <node ref="BIT9" pin="9" pinfunction="E9_9" pintype="passive"/>
+      <node ref="J1" pin="14" pinfunction="A6_14" pintype="passive"/>
+      <node ref="K1" pin="11" pinfunction="NF_11" pintype="passive"/>
+    </net>
+    <net code="12" name="A7" class="Default">
+      <node ref="BIT1" pin="16" pinfunction="D5_16" pintype="passive"/>
+      <node ref="BIT2" pin="16" pinfunction="D5_16" pintype="passive"/>
+      <node ref="BIT3" pin="16" pinfunction="D5_16" pintype="passive"/>
+      <node ref="BIT4" pin="16" pinfunction="D5_16" pintype="passive"/>
+      <node ref="BIT5" pin="16" pinfunction="D5_16" pintype="passive"/>
+      <node ref="BIT6" pin="16" pinfunction="D5_16" pintype="passive"/>
+      <node ref="BIT7" pin="16" pinfunction="D5_16" pintype="passive"/>
+      <node ref="BIT8" pin="16" pinfunction="D5_16" pintype="passive"/>
+      <node ref="BIT9" pin="16" pinfunction="D5_16" pintype="passive"/>
+      <node ref="J1" pin="15" pinfunction="A7_15" pintype="passive"/>
+    </net>
+    <net code="13" name="A8" class="Default">
+      <node ref="BIT1" pin="1" pinfunction="E1_1" pintype="passive"/>
+      <node ref="BIT1" pin="12" pinfunction="D9_12" pintype="passive"/>
+      <node ref="BIT2" pin="1" pinfunction="E1_1" pintype="passive"/>
+      <node ref="BIT2" pin="12" pinfunction="D9_12" pintype="passive"/>
+      <node ref="BIT3" pin="1" pinfunction="E1_1" pintype="passive"/>
+      <node ref="BIT3" pin="12" pinfunction="D9_12" pintype="passive"/>
+      <node ref="BIT4" pin="1" pinfunction="E1_1" pintype="passive"/>
+      <node ref="BIT4" pin="12" pinfunction="D9_12" pintype="passive"/>
+      <node ref="BIT5" pin="1" pinfunction="E1_1" pintype="passive"/>
+      <node ref="BIT5" pin="12" pinfunction="D9_12" pintype="passive"/>
+      <node ref="BIT6" pin="1" pinfunction="E1_1" pintype="passive"/>
+      <node ref="BIT6" pin="12" pinfunction="D9_12" pintype="passive"/>
+      <node ref="BIT7" pin="1" pinfunction="E1_1" pintype="passive"/>
+      <node ref="BIT7" pin="12" pinfunction="D9_12" pintype="passive"/>
+      <node ref="BIT8" pin="1" pinfunction="E1_1" pintype="passive"/>
+      <node ref="BIT8" pin="12" pinfunction="D9_12" pintype="passive"/>
+      <node ref="BIT9" pin="1" pinfunction="E1_1" pintype="passive"/>
+      <node ref="BIT9" pin="12" pinfunction="D9_12" pintype="passive"/>
+      <node ref="J1" pin="17" pinfunction="A8_17" pintype="passive"/>
+    </net>
+    <net code="14" name="A9" class="Default">
+      <node ref="BIT1" pin="11" pinfunction="D10_11" pintype="passive"/>
+      <node ref="BIT2" pin="11" pinfunction="D10_11" pintype="passive"/>
+      <node ref="BIT3" pin="11" pinfunction="D10_11" pintype="passive"/>
+      <node ref="BIT4" pin="11" pinfunction="D10_11" pintype="passive"/>
+      <node ref="BIT5" pin="11" pinfunction="D10_11" pintype="passive"/>
+      <node ref="BIT6" pin="11" pinfunction="D10_11" pintype="passive"/>
+      <node ref="BIT7" pin="11" pinfunction="D10_11" pintype="passive"/>
+      <node ref="BIT8" pin="11" pinfunction="D10_11" pintype="passive"/>
+      <node ref="BIT9" pin="11" pinfunction="D10_11" pintype="passive"/>
+      <node ref="J1" pin="18" pinfunction="A9_18" pintype="passive"/>
+    </net>
+    <net code="15" name="A10" class="Default">
+      <node ref="J1" pin="19" pinfunction="A10_19" pintype="passive"/>
+      <node ref="K1" pin="8" pinfunction="NA_8" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="1D_2" pintype="passive"/>
+    </net>
+    <net code="16" name="A11" class="Default">
+      <node ref="J1" pin="24" pinfunction="A11_24" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="2D_12" pintype="passive"/>
+    </net>
+    <net code="17" name="ATIVO" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="2Q_9" pintype="passive"/>
+    </net>
+    <net code="18" name="AUX1" class="Default">
+      <node ref="J1" pin="31" pinfunction="AUX1_31" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="2CLK_11" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="1CLK_3" pintype="passive"/>
+    </net>
+    <net code="19" name="DP" class="Default">
+      <node ref="BIT9" pin="2" pinfunction="E2_2" pintype="passive"/>
+      <node ref="J1" pin="29" pinfunction="DP_29" pintype="passive"/>
+    </net>
+    <net code="20" name="DQ0" class="Default">
+      <node ref="BIT1" pin="18" pinfunction="D3_18" pintype="passive"/>
+      <node ref="BIT1" pin="2" pinfunction="E2_2" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="DQ0_3" pintype="passive"/>
+    </net>
+    <net code="21" name="DQ1" class="Default">
+      <node ref="BIT2" pin="18" pinfunction="D3_18" pintype="passive"/>
+      <node ref="BIT2" pin="2" pinfunction="E2_2" pintype="passive"/>
+      <node ref="J1" pin="6" pinfunction="DQ1_6" pintype="passive"/>
+    </net>
+    <net code="22" name="DQ2" class="Default">
+      <node ref="BIT3" pin="18" pinfunction="D3_18" pintype="passive"/>
+      <node ref="BIT3" pin="2" pinfunction="E2_2" pintype="passive"/>
+      <node ref="J1" pin="10" pinfunction="DQ2_10" pintype="passive"/>
+    </net>
+    <net code="23" name="DQ3" class="Default">
+      <node ref="BIT4" pin="18" pinfunction="D3_18" pintype="passive"/>
+      <node ref="BIT4" pin="2" pinfunction="E2_2" pintype="passive"/>
+      <node ref="J1" pin="13" pinfunction="DQ3_13" pintype="passive"/>
+    </net>
+    <net code="24" name="DQ4" class="Default">
+      <node ref="J1" pin="16" pinfunction="DQ4_16" pintype="passive"/>
+      <node ref="K4" pin="13" pinfunction="COM_13" pintype="passive"/>
+    </net>
+    <net code="25" name="DQ4_BIT5" class="Default">
+      <node ref="BIT5" pin="18" pinfunction="D3_18" pintype="passive"/>
+      <node ref="BIT5" pin="2" pinfunction="E2_2" pintype="passive"/>
+      <node ref="K4" pin="9" pinfunction="NA_9" pintype="passive"/>
+    </net>
+    <net code="26" name="DQ5" class="Default">
+      <node ref="BIT6" pin="18" pinfunction="D3_18" pintype="passive"/>
+      <node ref="BIT6" pin="2" pinfunction="E2_2" pintype="passive"/>
+      <node ref="J1" pin="20" pinfunction="DQ5_20" pintype="passive"/>
+    </net>
+    <net code="27" name="DQ6" class="Default">
+      <node ref="BIT7" pin="18" pinfunction="D3_18" pintype="passive"/>
+      <node ref="BIT7" pin="2" pinfunction="E2_2" pintype="passive"/>
+      <node ref="J1" pin="23" pinfunction="DQ6_23" pintype="passive"/>
+    </net>
+    <net code="28" name="DQ7" class="Default">
+      <node ref="BIT8" pin="18" pinfunction="D3_18" pintype="passive"/>
+      <node ref="BIT8" pin="2" pinfunction="E2_2" pintype="passive"/>
+      <node ref="J1" pin="25" pinfunction="DQ7_25" pintype="passive"/>
+    </net>
+    <net code="29" name="FURO_D2" class="Default">
+      <node ref="BIT1" pin="19" pinfunction="D2_19" pintype="passive"/>
+      <node ref="BIT2" pin="19" pinfunction="D2_19" pintype="passive"/>
+      <node ref="BIT3" pin="19" pinfunction="D2_19" pintype="passive"/>
+      <node ref="BIT4" pin="19" pinfunction="D2_19" pintype="passive"/>
+      <node ref="BIT5" pin="19" pinfunction="D2_19" pintype="passive"/>
+      <node ref="BIT6" pin="19" pinfunction="D2_19" pintype="passive"/>
+      <node ref="BIT7" pin="19" pinfunction="D2_19" pintype="passive"/>
+      <node ref="BIT8" pin="19" pinfunction="D2_19" pintype="passive"/>
+      <node ref="BIT9" pin="19" pinfunction="D2_19" pintype="passive"/>
+      <node ref="K2" pin="13" pinfunction="COM_13" pintype="passive"/>
+      <node ref="K3" pin="13" pinfunction="COM_13" pintype="passive"/>
+    </net>
+    <net code="30" name="FURO_D4" class="Default">
+      <node ref="BIT1" pin="17" pinfunction="D4_17" pintype="passive"/>
+      <node ref="BIT2" pin="17" pinfunction="D4_17" pintype="passive"/>
+      <node ref="BIT3" pin="17" pinfunction="D4_17" pintype="passive"/>
+      <node ref="BIT4" pin="17" pinfunction="D4_17" pintype="passive"/>
+      <node ref="BIT5" pin="17" pinfunction="D4_17" pintype="passive"/>
+      <node ref="BIT6" pin="17" pinfunction="D4_17" pintype="passive"/>
+      <node ref="BIT7" pin="17" pinfunction="D4_17" pintype="passive"/>
+      <node ref="BIT8" pin="17" pinfunction="D4_17" pintype="passive"/>
+      <node ref="BIT9" pin="17" pinfunction="D4_17" pintype="passive"/>
+      <node ref="K1" pin="13" pinfunction="COM_13" pintype="passive"/>
+    </net>
+    <net code="31" name="FURO_E5" class="Default">
+      <node ref="BIT1" pin="5" pinfunction="E5_5" pintype="passive"/>
+      <node ref="BIT2" pin="5" pinfunction="E5_5" pintype="passive"/>
+      <node ref="BIT3" pin="5" pinfunction="E5_5" pintype="passive"/>
+      <node ref="BIT4" pin="5" pinfunction="E5_5" pintype="passive"/>
+      <node ref="BIT5" pin="5" pinfunction="E5_5" pintype="passive"/>
+      <node ref="BIT6" pin="5" pinfunction="E5_5" pintype="passive"/>
+      <node ref="BIT7" pin="5" pinfunction="E5_5" pintype="passive"/>
+      <node ref="BIT8" pin="5" pinfunction="E5_5" pintype="passive"/>
+      <node ref="BIT9" pin="5" pinfunction="E5_5" pintype="passive"/>
+      <node ref="K1" pin="4" pinfunction="COM_4" pintype="passive"/>
+    </net>
+    <net code="32" name="FURO_E8" class="Default">
+      <node ref="BIT1" pin="8" pinfunction="E8_8" pintype="passive"/>
+      <node ref="BIT2" pin="8" pinfunction="E8_8" pintype="passive"/>
+      <node ref="BIT3" pin="8" pinfunction="E8_8" pintype="passive"/>
+      <node ref="BIT4" pin="8" pinfunction="E8_8" pintype="passive"/>
+      <node ref="BIT5" pin="8" pinfunction="E8_8" pintype="passive"/>
+      <node ref="BIT6" pin="8" pinfunction="E8_8" pintype="passive"/>
+      <node ref="BIT7" pin="8" pinfunction="E8_8" pintype="passive"/>
+      <node ref="BIT8" pin="8" pinfunction="E8_8" pintype="passive"/>
+      <node ref="BIT9" pin="8" pinfunction="E8_8" pintype="passive"/>
+      <node ref="K2" pin="4" pinfunction="COM_4" pintype="passive"/>
+      <node ref="K3" pin="4" pinfunction="COM_4" pintype="passive"/>
+    </net>
+    <net code="33" name="GND" class="Default">
+      <node ref="BIT1" pin="20" pinfunction="D1_20" pintype="passive"/>
+      <node ref="BIT2" pin="20" pinfunction="D1_20" pintype="passive"/>
+      <node ref="BIT3" pin="20" pinfunction="D1_20" pintype="passive"/>
+      <node ref="BIT4" pin="20" pinfunction="D1_20" pintype="passive"/>
+      <node ref="BIT5" pin="20" pinfunction="D1_20" pintype="passive"/>
+      <node ref="BIT6" pin="20" pinfunction="D1_20" pintype="passive"/>
+      <node ref="BIT7" pin="20" pinfunction="D1_20" pintype="passive"/>
+      <node ref="BIT8" pin="20" pinfunction="D1_20" pintype="passive"/>
+      <node ref="BIT9" pin="20" pinfunction="D1_20" pintype="passive"/>
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J1" pin="22" pinfunction="GND_22" pintype="passive"/>
+      <node ref="J1" pin="9" pinfunction="GND_9" pintype="passive"/>
+      <node ref="K2" pin="9" pinfunction="NA_9" pintype="passive"/>
+      <node ref="K3" pin="9" pinfunction="NA_9" pintype="passive"/>
+      <node ref="K4" pin="4" pinfunction="COM_4" pintype="passive"/>
+      <node ref="T1" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="T2" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="GND_7" pintype="passive"/>
+    </net>
+    <net code="34" name="MODO_18P" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="1Q_5" pintype="passive"/>
+    </net>
+    <net code="35" name="Net-(D2-A)" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="K1" pin="16" pintype="passive"/>
+      <node ref="K2" pin="16" pintype="passive"/>
+      <node ref="K3" pin="16" pintype="passive"/>
+      <node ref="T1" pin="1" pinfunction="C_1" pintype="passive"/>
+    </net>
+    <net code="36" name="Net-(D3-A)" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="K4" pin="16" pintype="passive"/>
+      <node ref="T2" pin="1" pinfunction="C_1" pintype="passive"/>
+    </net>
+    <net code="37" name="Net-(K4B-NA)" class="Default">
+      <node ref="K4" pin="8" pinfunction="NA_8" pintype="passive"/>
+      <node ref="LED1" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="38" name="Net-(K4C-NF)" class="Default">
+      <node ref="K4" pin="11" pinfunction="NF_11" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+    <net code="39" name="Net-(LED1-A)" class="Default">
+      <node ref="LED1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+    </net>
+    <net code="40" name="Net-(T1-B)" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="T1" pin="2" pinfunction="B_2" pintype="passive"/>
+    </net>
+    <net code="41" name="Net-(T2-B)" class="Default">
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="T2" pin="2" pinfunction="B_2" pintype="passive"/>
+    </net>
+    <net code="42" name="QP" class="Default">
+      <node ref="BIT9" pin="18" pinfunction="D3_18" pintype="passive"/>
+      <node ref="J1" pin="26" pinfunction="QP_26" pintype="passive"/>
+    </net>
+    <net code="43" name="RESET" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="1/CLR_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="2/CLR_13" pintype="passive"/>
+    </net>
+    <net code="44" name="VCC" class="Default">
+      <node ref="BIT1" pin="10" pinfunction="E10_10" pintype="passive"/>
+      <node ref="BIT2" pin="10" pinfunction="E10_10" pintype="passive"/>
+      <node ref="BIT3" pin="10" pinfunction="E10_10" pintype="passive"/>
+      <node ref="BIT4" pin="10" pinfunction="E10_10" pintype="passive"/>
+      <node ref="BIT5" pin="10" pinfunction="E10_10" pintype="passive"/>
+      <node ref="BIT6" pin="10" pinfunction="E10_10" pintype="passive"/>
+      <node ref="BIT7" pin="10" pinfunction="E10_10" pintype="passive"/>
+      <node ref="BIT8" pin="10" pinfunction="E10_10" pintype="passive"/>
+      <node ref="BIT9" pin="10" pinfunction="E10_10" pintype="passive"/>
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="VCC_1" pintype="passive"/>
+      <node ref="J1" pin="30" pinfunction="VCC_30" pintype="passive"/>
+      <node ref="K2" pin="6" pinfunction="NF_6" pintype="passive"/>
+      <node ref="K3" pin="6" pinfunction="NF_6" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="45" name="VCC2" class="Default">
+      <node ref="J1" pin="32" pinfunction="VCC2_32" pintype="passive"/>
+    </net>
+    <net code="46" name="VX" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="K1" pin="1" pintype="passive"/>
+      <node ref="K2" pin="1" pintype="passive"/>
+      <node ref="K3" pin="1" pintype="passive"/>
+      <node ref="K4" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="2/PRE_10" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="VCC_14" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="1/PRE_4" pintype="passive"/>
+    </net>
+    <net code="47" name="unconnected-(K4B-NF-Pad6)" class="Default">
+      <node ref="K4" pin="6" pinfunction="NF_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U1-1/Q-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="1/Q_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U1-2/Q-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="2/Q_8" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

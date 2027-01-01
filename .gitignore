@@ -1,0 +1,14 @@
+# dumps do firmware e tudo que sai deles / firmware dumps and anything derived from them
+*.bin
+*.BIN
+*.rom
+textos.txt
+lst.asm
+raw.asm
+dis.pkl
+# temporarios
+__pycache__/
+*.kicad_prl
+*-backups/
+fp-info-cache
+~*
