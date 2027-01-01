@@ -11,4 +11,4 @@ if errorlevel 1 (
   echo Instalando o pyserial / Installing pyserial...
   py -3 -m pip install pyserial
 )
-start "" pyw -3 simcheck_link_v1.03.py %*
+start "" pyw -3 simcheck_link_v1.06.py %*

@@ -34,15 +34,45 @@ Todo adaptador fala com o SIMCHECK por um único pino extra do conector:
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulador que roda a ROM contra a netlist do KiCad | funcionando |
 | [adaptador_1e4bits](adaptador_1e4bits) | adaptador DIP de 1 e 4 bits, convertido do Eagle para o KiCad | roteado; ainda não fabricado nesta versão |
 | [rom_teste](rom_teste) | [patch IPS](rom_teste/simcheck254_teste_v1.01.ips) e fonte de uma ROM com 6 testes de bancada no lugar da DEMO | testada só em emulação |
+| [rom_tabajara](rom_tabajara) | **ROM 2.55**: patch IPS e fonte, com monitor pela serial | monitor e soquete testados no aparelho |
+| [ponte](ponte) | ponte serial de linha de comando, usada no desenvolvimento | testada no aparelho |
 | [programa_pc](programa_pc) | **SIMCHECK Link**: programa de PC para o SIMCHECK clássico com o módulo serial (Python) | testado no aparelho |
 | [modulo_serial](modulo_serial) | módulo serial: circuito do original, GAL que substitui a PEEL protegida, duas placas novas (clone e Pico 2) e caixa 3D | a GAL funcionou no aparelho; **as placas ainda não foram fabricadas** |
 | [desmontagem](desmontagem) | ferramentas que criam a listagem comentada a partir do seu dump | funcionando |
 
 ### SIMCHECK Link
 
-Tela do SIMCHECK no PC, teclas remotas, desenho dos chips ou do pente com o pino a conferir, registro dos testes com relatório e planilha, e cópia do setup. Reconhece sozinho o Bank Adapter, a 40-BIT PORT (pentes de 72 pinos) e o testador de SRAM. Para o SIMCHECK / SIMCHECK PLUS clássico, firmware 2.54; **não serve para o SIMCHECK II**. Abre em português ou inglês, conforme o idioma do sistema, e traz três demonstrações que rodam sem o aparelho. Instruções em [programa_pc](programa_pc/LEIA-ME_simcheck_link_v1.03.md).
+Tela do SIMCHECK no PC, teclas remotas, desenho dos chips ou do pente com o pino a conferir, registro dos testes com relatório e planilha, e cópia do setup. Reconhece sozinho o Bank Adapter, a 40-BIT PORT (pentes de 72 pinos) e o testador de SRAM. Para o SIMCHECK / SIMCHECK PLUS clássico, firmware 2.54; **não serve para o SIMCHECK II**. Abre em português ou inglês, conforme o idioma do sistema, e traz três demonstrações que rodam sem o aparelho. Instruções em [programa_pc](programa_pc/LEIA-ME_simcheck_link_v1.06.md).
 
 ![SIMCHECK Link com um pente de 72 pinos](docs/figuras/simcheck_link_pt_v1.03.png)
+
+### ROM 2.55 e leitura/gravação de memórias
+
+A [ROM Tabajara](rom_tabajara/LEIA-ME_rom_v1.02.md) é um patch sobre a 2.54 que acrescenta um monitor pela serial. Com ela, o SIMCHECK Link 1.06 ganha a aba **Ler e gravar**: NVRAM, relógio, EEPROM, FRAM e SRAM no soquete do testador de SRAM (a situação de cada chip está no [LEIA-ME do programa](programa_pc/LEIA-ME_simcheck_link_v1.06.md)). **Na tela inicial o aparelho testa e apaga o chip que estiver no soquete**: siga os avisos do programa.
+
+![O monitor no visor](docs/figuras/foto_rom_tabajara_monitor.jpg)
+
+### Fotos
+
+O aparelho por dentro:
+
+![Placa da CPU](docs/figuras/foto_interior_placa_cpu.jpg)
+
+![Placa do teclado e do visor](docs/figuras/foto_interior_placa_teclado_lcd.jpg)
+
+Adaptadores da INNOVENTIONS:
+
+![Adaptadores originais](docs/figuras/foto_adaptadores_innoventions.jpg)
+
+Os primeiros adaptadores DIP de 1 e 4 bits, em placa padrão:
+
+![Frente](docs/figuras/foto_adaptadores_1e4bits_protoboard_frente.jpg)
+
+![Verso](docs/figuras/foto_adaptadores_1e4bits_protoboard_verso.jpg)
+
+A bancada, com a 40-BIT PORT e o Bank Adapter:
+
+![Bancada](docs/figuras/foto_bancada_completa.jpg)
 
 ### Módulo serial
 
@@ -134,15 +164,23 @@ Every adapter talks to SIMCHECK through a single extra pin on the connector:
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulator that runs the ROM against the KiCad netlist | working |
 | [adaptador_1e4bits](adaptador_1e4bits) | 1-bit / 4-bit DIP adapter, converted from Eagle to KiCad | routed; this version not manufactured yet |
 | [rom_teste](rom_teste) | [IPS patch](rom_teste/simcheck254_teste_v1.01.ips) and source of a ROM with 6 bench tests in place of the DEMO | tested in emulation only |
+| [rom_tabajara](rom_tabajara) | **ROM 2.55**: IPS patch and source, with a serial monitor | monitor and socket tested on a real unit |
+| [ponte](ponte) | command line serial bridge used during development | tested on a real unit |
 | [programa_pc](programa_pc) | **SIMCHECK Link**: PC program for the classic SIMCHECK with the serial module (Python) | tested on a real unit |
 | [modulo_serial](modulo_serial) | serial module: original circuit, GAL that replaces the protected PEEL, two new boards (clone and Pico 2) and a 3D printed case | the GAL worked on a real unit; **the boards have not been made yet** |
 | [desmontagem](desmontagem) | tools that create the commented listing from your dump | working |
 
 ### SIMCHECK Link
 
-The SIMCHECK screen on your PC, remote keys, a drawing of the chips or module with the pin to check, a test log with report and spreadsheet, and setup backup. It recognizes the Bank Adapter, the 40-BIT PORT (72-pin modules) and the SRAM tester by itself. For the classic SIMCHECK / SIMCHECK PLUS with firmware 2.54; **it is not for the SIMCHECK II**. It starts in Portuguese or English, following the system language, and includes three demos that run without the unit. Instructions in [programa_pc](programa_pc/README_simcheck_link_en_v1.03.md).
+The SIMCHECK screen on your PC, remote keys, a drawing of the chips or module with the pin to check, a test log with report and spreadsheet, and setup backup. It recognizes the Bank Adapter, the 40-BIT PORT (72-pin modules) and the SRAM tester by itself. For the classic SIMCHECK / SIMCHECK PLUS with firmware 2.54; **it is not for the SIMCHECK II**. It starts in Portuguese or English, following the system language, and includes three demos that run without the unit. Instructions in [programa_pc](programa_pc/README_simcheck_link_en_v1.06.md).
 
 ![SIMCHECK Link with a 72-pin module](docs/figuras/simcheck_link_en_v1.03.png)
+
+### ROM 2.55 and reading/writing memories
+
+The [Tabajara ROM](rom_tabajara/README_rom_en_v1.02.md) is a patch on 2.54 that adds a serial monitor. With it, SIMCHECK Link 1.06 gains a **Read and write** tab: NVRAM, clock chips, EEPROM, FRAM and SRAM in the SRAM tester socket (the status of each chip is in the [program README](programa_pc/README_simcheck_link_en_v1.06.md)). **On the standby screen the unit tests and erases whatever chip is in the socket**: follow the program's prompts.
+
+Photos of the inside of the unit, the original adapters and the first home-made ones are in the Portuguese section above.
 
 ### Serial module
 
