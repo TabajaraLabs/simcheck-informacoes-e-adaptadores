@@ -1,0 +1,1 @@
+{"borda":0.35,"via":0.8,"classes":[{"n":"Default","w":0.25,"c":0.2},{"n":"Alimentacao","w":0.8,"c":0.2,"nets":["V9","+5V","GND","VSYS"]}]}

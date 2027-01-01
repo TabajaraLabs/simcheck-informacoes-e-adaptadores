@@ -1,0 +1,10 @@
+telas: ['                |SIMCHECK Ver2.54', 'Selftest: OK  8K| (C) 1989, 1997 ', 'AUTO SPEED/SIZE |SIMCHECK SETUP! ']
+RAM 700h: 61 01 61 00 00 00 10 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00
+EEPROM  : 61 01 61 00 00 00 10 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00
+partidas I2C 2 acessos 1442 conflitos no SDA 0 UART selecionada em 1090h: 0
+enviado  61 01 61 00 00 00 10 05 2a 4f 74 99 be e3 08 2d 52 77 9c c1 e6 0b
+EEPROM   61 01 61 00 00 00 10 05 00 4f 74 99 be e3 08 2d 52 77 9c c1 e6 0b
+RAM 700h 61 01 61 00 00 00 10 00 00 00 74 99 be e3 08 2d 52 77 9c c1 00 0b
+eco b'*b\x02b\x01\x01\x01\x11\x06+Pu\x9a\xbf\xe4\t.Sx\x9d\xc2\xe7\x0c*wSAVING SETUP... wSETUP ERROR:  NO40'
+gravacoes [(0, 191), (1, 97), (2, 1), (3, 97), (4, 0), (5, 0), (6, 0), (7, 16), (8, 5), (9, 0), (10, 79), (11, 116), (12, 153), (13, 190), (14, 227), (15, 8), (16, 45), (17, 82), (18, 119), (19, 156), (20, 193), (21, 230), (22, 11), (23, 0), (24, 0), (25, 0), (26, 0)]
+EEPROM = enviado? False assinatura BF conflitos 0

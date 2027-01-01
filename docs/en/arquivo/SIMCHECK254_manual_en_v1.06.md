@@ -1,6 +1,6 @@
 # SIMCHECK 2.54 - Functions and peripherals manual (v1.06)
 
-*[Versão em português](../pt/SIMCHECK254_manual_v1.06.md)*
+*[Versão em português](../../pt/arquivo/SIMCHECK254_manual_v1.06.md)*
 
 Analysis of a SIMCHECK EPROM with firmware 2.54 (65,536 bytes, md5 `fe029bedc1bc7f9c304a8c39dcd44d08`), cross-checked against the original SIMCHECK/SIMCHECK PLUS manual.
 
@@ -116,7 +116,7 @@ Read in the code (routines C0A5h-C430h and the diagnostic screens) and consisten
 
 **Addresses at the connector:** A0-A7 come from address bits n and n+8; A8 from PA16 and PA17; A9 from the window (4000h or 8000h) and from bit 3 of port 20h.
 
-The protocol used with the adapters is in the [adapter guide](../en).
+The protocol used with the adapters is in the [adapter guide](../../en).
 
 ### 4.4 Timer and time keeping
 
@@ -132,11 +132,11 @@ The firmware loads 8 custom characters into CGRAM (`LCD_CarregaCGRAM`, 64 bytes)
 
 **Set A (C025h)** - progress bar, arrow and check mark:
 
-![set A](../figuras/cgram_A_v1.01.png)
+![set A](../../figuras/cgram_A_v1.01.png)
 
 **Set B (C065h)** - spinning "clock/timer", arrows and check mark:
 
-![set B](../figuras/cgram_B_v1.01.png)
+![set B](../../figuras/cgram_B_v1.01.png)
 
 The manual calls the test animation the "graphic display". The labels under each drawing are mine, in Portuguese.
 
@@ -303,7 +303,7 @@ Read from a unit with the factory setup: `61 01 61 00 00 00 10`, and zeros from 
 
 The manual says the protocol is proprietary and does not publish it; what follows came from the code and was checked on 1 January 2027 by talking to a real unit (**[UNIT]**). DB9 connector: pin 2 TxD, pin 3 RxD, pin 5 GND [MAN]. The link runs at **9600 bps, 8N1**. [ROM][UNIT]
 
-The [SIMCHECK Link](../../programa_pc) program uses this protocol.
+The [SIMCHECK Link](../../../programa_pc) program uses this protocol.
 
 ### 12.1 PC to SIMCHECK
 

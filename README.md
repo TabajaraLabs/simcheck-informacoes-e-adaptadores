@@ -28,20 +28,27 @@ Todo adaptador fala com o SIMCHECK por um único pino extra do conector:
 
 | Pasta | Conteúdo | Situação |
 |---|---|---|
-| [docs/pt](docs/pt) | [Manual do firmware 2.54](docs/pt/SIMCHECK254_manual_v1.06.md) e [guia dos adaptadores](docs/pt/ADAPTADORES_SIMCHECK_v1.07.md), em .md e PDF | em português e inglês |
+| [docs/pt](docs/pt) | [Manual do firmware 2.54](docs/pt/SIMCHECK254_manual_v1.07.md) e [guia dos adaptadores](docs/pt/ADAPTADORES_SIMCHECK_v1.08.md), em .md e PDF | em português e inglês |
 | [bank_adapter/original](bank_adapter/original) | esquema do Bank Adapter original, redesenhado | alguns contatos dos relés ainda por medir |
 | [bank_adapter/novo](bank_adapter/novo) | versão nova, com relés comuns em soquete DIP-16 (KiCad) | roteada e simulada; **ainda não fabricada nem montada** |
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulador que roda a ROM contra a netlist do KiCad | funcionando |
 | [adaptador_1e4bits](adaptador_1e4bits) | adaptador DIP de 1 e 4 bits, convertido do Eagle para o KiCad | roteado; ainda não fabricado nesta versão |
 | [rom_teste](rom_teste) | [patch IPS](rom_teste/simcheck254_teste_v1.01.ips) e fonte de uma ROM com 6 testes de bancada no lugar da DEMO | testada só em emulação |
 | [programa_pc](programa_pc) | **SIMCHECK Link**: programa de PC para o SIMCHECK clássico com o módulo serial (Python) | testado no aparelho |
+| [modulo_serial](modulo_serial) | módulo serial: circuito do original, GAL que substitui a PEEL protegida, duas placas novas (clone e Pico 2) e caixa 3D | a GAL funcionou no aparelho; **as placas ainda não foram fabricadas** |
 | [desmontagem](desmontagem) | ferramentas que criam a listagem comentada a partir do seu dump | funcionando |
 
 ### SIMCHECK Link
 
-Tela do SIMCHECK no PC, teclas remotas, mapa dos chips, registro dos testes com relatório e planilha, e cópia do setup. Para o SIMCHECK / SIMCHECK PLUS clássico, firmware 2.54; **não serve para o SIMCHECK II**. Abre em português ou inglês, conforme o idioma do sistema. Traz uma demonstração com um teste real gravado, que roda sem o aparelho. Instruções em [programa_pc](programa_pc/LEIA-ME_simcheck_link_v1.02.md).
+Tela do SIMCHECK no PC, teclas remotas, desenho dos chips ou do pente com o pino a conferir, registro dos testes com relatório e planilha, e cópia do setup. Reconhece sozinho o Bank Adapter, a 40-BIT PORT (pentes de 72 pinos) e o testador de SRAM. Para o SIMCHECK / SIMCHECK PLUS clássico, firmware 2.54; **não serve para o SIMCHECK II**. Abre em português ou inglês, conforme o idioma do sistema, e traz três demonstrações que rodam sem o aparelho. Instruções em [programa_pc](programa_pc/LEIA-ME_simcheck_link_v1.03.md).
 
-![SIMCHECK Link](docs/figuras/simcheck_link_pt_v1.02.png)
+![SIMCHECK Link com um pente de 72 pinos](docs/figuras/simcheck_link_pt_v1.03.png)
+
+### Módulo serial
+
+O módulo serial original (INN-8448-11) guarda o TEST SETUP e liga o SIMCHECK ao PC. A lógica dele está numa PEEL protegida contra leitura; uma GAL16V8 com equações novas funcionou no lugar dela. Há duas placas para quem não tem o módulo: uma com os mesmos CIs do original e outra só com um Raspberry Pi Pico 2. Detalhes em [modulo_serial](modulo_serial/LEIA-ME_modulo_serial_v1.04.md).
+
+![Placa com o Pico 2](modulo_serial/figuras/serial_pico2_3d_v1.00.png)
 
 ### Bank Adapter novo
 
@@ -93,7 +100,7 @@ SIMCHECK_ROM=/caminho/sua_rom.bin python3 simula_rapido.py 0 60
 
 ### Limites
 
-- Nada aqui foi testado num SIMCHECK real além das medidas e do conserto do Bank Adapter original.
+- Testados num SIMCHECK real: o conserto do Bank Adapter original, o SIMCHECK Link e a GAL do módulo serial. As placas novas, a caixa e a ROM de teste só passaram por simulação.
 - Cada afirmação dos manuais traz a origem: código, foto, medida, manual ou dedução.
 - Guarde a EPROM original antes de experimentar a ROM de teste.
 
@@ -121,20 +128,27 @@ Every adapter talks to SIMCHECK through a single extra pin on the connector:
 
 | Folder | Contents | Status |
 |---|---|---|
-| [docs/en](docs/en) | [Firmware 2.54 manual](docs/en/SIMCHECK254_manual_en_v1.06.md) and [adapter guide](docs/en/SIMCHECK_ADAPTERS_en_v1.07.md), as .md and PDF | in Portuguese and English |
+| [docs/en](docs/en) | [Firmware 2.54 manual](docs/en/SIMCHECK254_manual_en_v1.07.md) and [adapter guide](docs/en/SIMCHECK_ADAPTERS_en_v1.08.md), as .md and PDF | in Portuguese and English |
 | [bank_adapter/original](bank_adapter/original) | redrawn schematic of the original Bank Adapter (English PDF: `_en`) | some relay contacts still to be measured |
 | [bank_adapter/novo](bank_adapter/novo) | new version with common relays in DIP-16 sockets (KiCad) | routed and simulated; **not manufactured or built yet** |
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulator that runs the ROM against the KiCad netlist | working |
 | [adaptador_1e4bits](adaptador_1e4bits) | 1-bit / 4-bit DIP adapter, converted from Eagle to KiCad | routed; this version not manufactured yet |
 | [rom_teste](rom_teste) | [IPS patch](rom_teste/simcheck254_teste_v1.01.ips) and source of a ROM with 6 bench tests in place of the DEMO | tested in emulation only |
 | [programa_pc](programa_pc) | **SIMCHECK Link**: PC program for the classic SIMCHECK with the serial module (Python) | tested on a real unit |
+| [modulo_serial](modulo_serial) | serial module: original circuit, GAL that replaces the protected PEEL, two new boards (clone and Pico 2) and a 3D printed case | the GAL worked on a real unit; **the boards have not been made yet** |
 | [desmontagem](desmontagem) | tools that create the commented listing from your dump | working |
 
 ### SIMCHECK Link
 
-The SIMCHECK screen on your PC, remote keys, a chip map, a test log with report and spreadsheet, and setup backup. For the classic SIMCHECK / SIMCHECK PLUS with firmware 2.54; **it is not for the SIMCHECK II**. It includes a demo with a recorded real test, which runs without the unit. It starts in Portuguese or English, following the system language, and you can switch at any time. Instructions in [programa_pc](programa_pc/README_simcheck_link_en_v1.02.md).
+The SIMCHECK screen on your PC, remote keys, a drawing of the chips or module with the pin to check, a test log with report and spreadsheet, and setup backup. It recognizes the Bank Adapter, the 40-BIT PORT (72-pin modules) and the SRAM tester by itself. For the classic SIMCHECK / SIMCHECK PLUS with firmware 2.54; **it is not for the SIMCHECK II**. It starts in Portuguese or English, following the system language, and includes three demos that run without the unit. Instructions in [programa_pc](programa_pc/README_simcheck_link_en_v1.03.md).
 
-![SIMCHECK Link](docs/figuras/simcheck_link_en_v1.02.png)
+![SIMCHECK Link with a 72-pin module](docs/figuras/simcheck_link_en_v1.03.png)
+
+### Serial module
+
+The original serial module (INN-8448-11) stores the TEST SETUP and connects SIMCHECK to a PC. Its logic sits in a read-protected PEEL; a GAL16V8 with new equations worked in its place. There are two boards for those who do not have the module: one with the same chips as the original and one with just a Raspberry Pi Pico 2. Details in [modulo_serial](modulo_serial/README_serial_module_en_v1.04.md).
+
+![Board with the original chips](modulo_serial/figuras/serial_clone_3d_v1.00.png)
 
 ### New Bank Adapter
 
@@ -174,7 +188,7 @@ The code comments, the listing and the test ROM messages are in Portuguese; the 
 
 ### Limits
 
-- Nothing here was tested on a real SIMCHECK beyond the measurements and the repair of the original Bank Adapter.
+- Tested on a real SIMCHECK: the repair of the original Bank Adapter, SIMCHECK Link and the GAL of the serial module. The new boards, the case and the test ROM have only been simulated.
 - Every statement in the manuals carries its source: code, photo, measurement, manual or inference.
 - Keep the original EPROM before trying the test ROM.
 

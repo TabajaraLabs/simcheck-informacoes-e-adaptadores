@@ -1,0 +1,4 @@
+telas: ['                |SIMCHECK Ver2.54', 'Selftest: OK  8K| (C) 1989, 1997 ', 'WARNING:   NVRAM|WAS N           ', 'WARNING:   NVRAM|WAS NOT DETECTED']
+RAM 700h: 61 01 61 00 00 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+EEPROM  : 61 01 61 00 00 00 10 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00
+partidas I2C 0 acessos 329 conflitos no SDA 0 UART selecionada em 1090h: 0

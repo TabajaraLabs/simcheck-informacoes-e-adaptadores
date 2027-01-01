@@ -1,0 +1,47 @@
+Name     SERPAL ;
+PartNo   SERPAL ;
+Date     01/01/2027 ;
+Revision 1.01 ;
+Designer Tabajara Labs ;
+Company  Tabajara Labs ;
+Assembly INN-8448-11 ;
+Location U2 ;
+Device   g16v8ma ;
+
+/* Modulo serial do SIMCHECK: equacoes RECONSTRUIDAS a partir da ROM 2.54
+   e das trilhas da placa. Nao e copia da PEEL18CV8 original.
+   O .jed que acompanha foi gerado por serpal.py; este fonte e equivalente
+   e ainda nao foi compilado no WinCUPL. */
+
+PIN 1  = NC1 ;      /* ligado ao pino 14 na placa */
+PIN 2  = MA3 ;
+PIN 3  = MA4 ;
+PIN 4  = nW ;
+PIN 5  = MA10 ;
+PIN 6  = nREG4 ;
+PIN 7  = nWR ;
+PIN 8  = nRD ;
+PIN 9  = TXD ;
+PIN 11 = RXD ;
+PIN 12 = SCL ;
+PIN 13 = SDA ;
+PIN 14 = SDAQ ;
+PIN 15 = nCEN ;
+PIN 16 = OEQ ;
+PIN 17 = SCLQ ;
+PIN 18 = nLED2 ;    /* vermelho */
+PIN 19 = nLED1 ;    /* verde */
+
+/* Porta 1090h: escrever liga o trinco, ler desliga */
+SCLQ = !nREG4 & MA4 & !MA3 & !nW & !nWR
+     # SCLQ & nRD # SCLQ & nREG4 # SCLQ & !MA4 # SCLQ & MA3 # SCLQ & nW ;
+SDAQ = !nREG4 & MA4 & !MA3 & nW & !MA10 & !nWR
+     # SDAQ & nRD # SDAQ & nREG4 # SDAQ & !MA4 # SDAQ & MA3 # SDAQ & !nW # SDAQ & MA10 ;
+OEQ  = !nREG4 & MA4 & !MA3 & nW & MA10 & !nWR
+     # OEQ & nRD # OEQ & nREG4 # OEQ & !MA4 # OEQ & MA3 # OEQ & !nW # OEQ & !MA10 ;
+
+SCL = SCLQ ;
+SDA = SDAQ ;  SDA.OE = OEQ & !SDAQ ;      /* coletor aberto, sobe pelo R1 */
+!nCEN  = !nREG4 & !MA4 & !MA3 ;           /* UART nas portas 80h a 585h */
+!nLED2 = !TXD ;
+!nLED1 = RXD ;

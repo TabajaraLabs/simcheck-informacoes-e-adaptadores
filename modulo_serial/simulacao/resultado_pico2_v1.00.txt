@@ -1,0 +1,8 @@
+telas: ['                |SIMCHECK Ver2.54']
+RAM 700h: 61 01 61 00 00 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+EEPROM  : 61 01 61 00 00 00 10 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00
+acessos 118 sem resposta (esperado): {'0x189b': 2, '0x888': 1}
+instrucoes ARM do -RD ate o dado pronto: {'0x80': (20, 21), '0x181': (18, 21)} | do fim do -RD ate soltar: max 9
+{R -> b'*a\x01a\x00\x00\x00\x10\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00C\xd3wSelftest: OK  8'
+{S gravou; bytes diferentes do enviado (esperado: so o 8, que a ROM zera): [8] assinatura BF gravacoes 27
+ecos b'*b\x02b\x01\x01\x01\x11\x06+Pu\x9a\xbf\xe4\t.Sx\x9d\xc2\xe7\x0c*wSAVIN'

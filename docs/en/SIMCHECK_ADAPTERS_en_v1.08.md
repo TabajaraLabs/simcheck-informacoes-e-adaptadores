@@ -1,6 +1,6 @@
-# SIMCHECK: how the adapters work (v1.07, 1 January 2027)
+# SIMCHECK: how the adapters work (v1.08, 1 January 2027)
 
-*[Versão em português](../pt/ADAPTADORES_SIMCHECK_v1.07.md)*
+*[Versão em português](../pt/ADAPTADORES_SIMCHECK_v1.08.md)*
 
 Certainty of each item: **[ROM]** read in the ROM 2.54 code; **[PHOTO]** traces seen in photos; **[MEAS]** measured on the bench; **[MAN]** manual; **[INF]** my inference, still to be checked.
 
@@ -302,3 +302,45 @@ The 40-BIT PORT (INN-8484) is the accessory that turns a SIMCHECK into a SIMCHEC
 - **Dual-function pins:** 51 (`A10` or `-CAS2`), 52 (`A11` or `-CAS3`), 25 (`-OE` or `A10`) and 3 (x36 or x40 module). [INF, from the name]
 - **PRD1 to PRD4:** the presence-detect pins of the 72-pin SIMM.
 - **Source:** pinout given by INNOVENTIONS to the author. Check it with a multimeter before connecting anything.
+
+## 9. SRAM tester: ports and pinout [ROM]
+
+A module on the 50-pin connector, with a 32-pin ZIF socket. Used on a real unit on 1 January 2027 with a 62256 and a 128K x 8 SRAM.
+
+**The test writes to the whole chip.** Do not insert an NVRAM, EEPROM, FRAM or battery-backed SRAM whose contents matter to you.
+
+The chip sits directly in the V20 memory map, in a 32 KB window at segment 4000h. The lines reach the socket out of order, and the missing ones come from an 8255 at 888h-88Bh, which also handles voltage and pin routing.
+
+| Port | Bits | Function |
+|---|---|---|
+| 888h (A) | 0-4 | enable the data path, active low: 1Eh = x8, 19h = x4 with /OE, 15h = x4, 0Dh = x1, 1Fh = off |
+| | 5 | used to detect the chip |
+| | 6-7 | pin routing: 80h = 28 and 32 pins, C0h = 24 pins, 00h or 40h = x4 and x1 |
+| 889h (B) | 0-3 | voltage code (0 to 9: 6.5 / 5.5 / 5.0 / 4.5 / 3.7 / 3.5 / 3.3 / 3.1 / 2.2 / 2.0 V) |
+| | 4 | turns off the chip supply |
+| | 5-7 | access time |
+| 88Ah (C) | 0, 1, 2, 5, 3, 4 | socket pins 26, 27, 28, 29, 30 and 32: address or supply [INF]. 10h = 32 pins, 18h = 28, 14h = 24, 12h = 22, 11h = 20 |
+| | 6-7 | 80h = /OE held high; C0h = measures access time |
+| 88Bh | | 8255 control |
+
+32-pin socket pins for x8 chips (smaller ones sit at the bottom, with pin 16 on GND):
+
+| On the chip | A0 | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 | A13 | A14 | A15 | A16 | A17 | A18 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Pin | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 27 | 26 | 23 | 25 | 4 | 28 | 3 | 31 | 2 | 30 | 1 |
+| Comes from | A0 | A1 | A2 | A3 | A4 | A5 | A10 | A11 | C1 | C0 | A6 | A8 | A7 | C2 | A9 | A13 | A12 | C3 | A14 |
+
+"Comes from": A = V20 address line; C = bit of port 88Ah.
+
+Data D0-D2 on 13-15 and D3-D7 on 17-21; /CE on 22, /OE on 24, /WE on 29 and GND on 16.
+
+**Results on a real unit:**
+
+| Chip | Access time | Lowest voltage | Retention at 2.0 V |
+|---|---|---|---|
+| 62256 | 65 ns | 3.1 V, at 115 ns | no |
+| 128K x 8 | 61 ns | 3.1 V, at 81 ns | yes |
+
+## 10. Serial module
+
+The serial module (INN-8448-11) has its own folder: [modulo_serial](../../modulo_serial). It holds the circuit, the GAL that replaces the protected PEEL, two new boards (one like the original and one with a Pico 2) and the 3D printed case.

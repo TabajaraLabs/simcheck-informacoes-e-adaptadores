@@ -1,10 +1,10 @@
-# SIMCHECK 2.54 - Manual de funções e periféricos (v1.06)
+# SIMCHECK 2.54 - Manual de funções e periféricos (v1.07)
 
-*[English version](../en/SIMCHECK254_manual_en_v1.06.md)*
+*[English version](../en/SIMCHECK254_manual_en_v1.07.md)*
 
 Análise de uma EPROM do SIMCHECK com firmware 2.54 (65.536 bytes, md5 `fe029bedc1bc7f9c304a8c39dcd44d08`), cruzada com o manual original do SIMCHECK/SIMCHECK PLUS.
 
-**Como ler as marcas:** **[ROM]** = lido no código; **[MAN]** = dito pelo manual do fabricante; **[APARELHO]** = visto num aparelho de verdade; **[INF]** = dedução minha, ainda não confirmada na placa. O código foi lido e, em parte, executado em emulação. Nada deste manual foi medido num aparelho.
+**Como ler as marcas:** **[ROM]** = lido no código; **[MAN]** = dito pelo manual do fabricante; **[APARELHO]** = visto num aparelho de verdade; **[INF]** = dedução minha, ainda não confirmada na placa. O código foi lido e, em parte, executado em emulação.
 
 A EPROM não está neste repositório: o firmware pertence à INNOVENTIONS.
 
@@ -262,6 +262,9 @@ Código de tensão (nibble baixo da porta A0h):
 |---|---|---|---|---|---|---|---|---|
 | Normal (V) | 6,5 | 5,5 | 5,0 | 4,5 | 4,5 | 4,0 | 3,8 | 3,6 |
 | Porta de 40 bits (V) | 6,5 | 5,5 | 5,0 | 4,5 | 3,5 | 3,3 | 3,2 | 3,0 |
+| Testador de SRAM (V) | 6,5 | 5,5 | 5,0 | 4,5 | 3,7 | 3,5 | 3,3 | 3,1 |
+
+O testador de SRAM tem ainda os códigos 8 (2,2 V) e 9 (2,0 V, usado no teste de retenção). As tabelas estão em C7B9h, C7E1h e 6B87h.
 
 São os rótulos que o firmware mostra; vale conferir com multímetro. Há ainda a escolha "SELECT TEST VOLT F1=5V F2=3.3V".
 
@@ -314,7 +317,7 @@ O programa [SIMCHECK Link](../../programa_pc) usa este protocolo.
 | `2` | F2 |
 | `3` | F3 |
 | `{L` | responde `*` e a fase atual (60Eh) |
-| `{S` | só em standby: responde `*`, recebe 22 bytes (para 700h a 715h), devolve cada byte **somado de 1**, grava na EEPROM e responde `*` no fim |
+| `{S` | só em standby: responde `*`, recebe 22 bytes (para 700h a 715h), devolve cada byte **somado de 1**, grava na EEPROM e responde `*` no fim [APARELHO] |
 | `{R` | só em standby: envia `*`, 21 bytes de 700h, `C` e a soma de 8 bits [APARELHO] |
 
 Fora do standby, `{S` devolve o código da fase e `{R` devolve `{`.
@@ -331,8 +334,8 @@ Registros terminados em CR (0Dh). Nem tudo leva a posição no LCD: nos campos s
 |---|---|
 | `a` | posição do cursor (80h = linha 1, C0h = linha 2), seguida do texto |
 | `b` | conjunto de símbolos carregado (`1` ou `2`), repetido |
-| `c` | evento: `00` limpa a tela no standby, `11` limpa a linha 2, `55` fim de uma volta do SINGLE BIT, `44` fim do AUTO-LOOP |
-| `d` | mapa de bits: símbolo (+30h) e quantidade (+30h); símbolo 7 = certo |
+| `c` | evento: `00` limpa a tela no standby, `11` limpa a linha 2, `88` tela com um valor ou modelo do setup, `55` fim de uma volta do SINGLE BIT, `44` fim do AUTO-LOOP |
+| `d` | mapa de bits: símbolo (+30h) e quantidade (+30h); símbolo 7 = certo. Com a 40-BIT PORT a quantidade **não** é o número de chips |
 | `e` | código de erro, repetido: `1` sem memória, `2` ligação, curto ou endereço, `3` bit com defeito, `4` limite de velocidade, `5` Presence Detect |
 | `f` | soft errors, em binário, repetido |
 | `g` | mapa dos bits no display, a partir da coluna 8: `F` = defeito, `_` ou 07h = sem defeito |
@@ -342,19 +345,39 @@ Registros terminados em CR (0Dh). Nem tudo leva a posição no LCD: nos campos s
 | `q` | SINGLE BIT: bit (+30h) e estado: `?` testando, 07h certo, `F` defeito |
 | `s` | velocidade, por exemplo `105nS` |
 | `t` | tempo: `t0:05.0` inteiro, `t.2` só os décimos, `t00` zera |
-| `u` | tipo de memória, em texto [ROM] |
+| `u` | parte do módulo em teste, em texto: `B1>Byte1` (banco e byte) ou `D00-08` (PS/2) |
 | `v` | código da tensão (seção 10), repetido; `voo` = desligada |
 | `w` | texto de tela inteira |
 | `y` | contador do AUTO-LOOP ou do bit |
 | `z` | tamanho, por exemplo `64Kx8` |
 
-`k`, `u`, `e4` e `e5` só foram vistos no código. `e1`, `e2` e `e3` apareceram no emulador, com memória ausente, em curto e com um bit ruim.
+`e4` e `e5` só foram vistos no código. `e1`, `e2` e `e3` apareceram no emulador, com memória ausente, em curto e com um bit ruim.
+
+### 12.3 O que aparece no LCD e não sai pela serial [ROM]
+
+O texto só é copiado para a serial enquanto a variável 641h vale 1. Foram conferidos, um a um, os 290 pontos do código que escrevem no LCD, rodando cada um no emulador: de 297 textos, **252 sempre saem, 29 nunca saem** e 16 dependem do caminho. Os que nunca saem:
+
+| Tela | Onde |
+|---|---|
+| todo o menu TEST FLOW | 08E5h a 09F3h |
+| ON/OFF do EDO SETUP | 0C70h |
+| escolha X36/X40 | 1389h |
+| "SPEED DRIFT" | 980Fh |
+| "CONTINUE (ERROR)" | AE96h |
+| "now switching..." | E338h |
+| "SIZE IS .. NOT .." | A0F8h |
+| "STATIC RAM TESTER IS ON" | 5B5Bh |
+| "READING:", "Code", "40:", "OK" e a seta do tamanho | 337Ah, 6101h, B5ECh, B675h, B658h |
+| mensagens de erro da partida | FDC8h, FDE9h, FE08h |
+| letras N e P do MODE | FC8Ah, FCB8h |
+
+O SIMCHECK Link desenha essas telas por conta própria, seguindo as teclas.
 
 ## 13. Expansões e adaptadores
 
 - **40-BIT PORT** (SIMM de 72 pinos): detectada escrevendo DFh/FDh no 8255 nº 2 e lendo de volta. [ROM]
 - **Adaptadores DIMM, cartão DRAM, PS/2, AST, x16, ZIP, x1/x4 e DIP**: mudam a mensagem de standby. [ROM]
-- **Testador de SRAM**: detectado no boot; tem tratadores de tecla próprios (região 5800h-6700h) e função de retenção a 2,0 V. [ROM][MAN]
+- **Testador de SRAM**: detectado no boot; tem tratadores de tecla próprios (região 5800h-6D60h). As portas e a pinagem do soquete estão na seção 9 do [guia dos adaptadores](ADAPTADORES_SIMCHECK_v1.08.md). [ROM][APARELHO]
 - **Soquete SIP ZIF de 32 pinos**: pino 31 = AUX1, pino 32 = espelho do Vdd. [MAN]
 - **Medição de corrente:** pontos de teste com 1 V = 1 A. [MAN]
 - Ao testar com o 40-BIT PORT, o firmware indica o chip como `Bn>Byte k` e lista os pinos de cada byte (textos 5162h-528Eh). [ROM][MAN]
@@ -505,7 +528,6 @@ Os nomes são meus; a listagem que `desmontagem/gera.py` cria usa os mesmos.
 ## 15. O que ficou em aberto
 
 - Laços internos dos testes (march, refresh, spikes, medição de velocidade, detecção de tamanho).
-- Testador de SRAM em detalhe.
 - Bit 7 da porta 20h e bits 2-3 da porta 40h.
 - Acessos em 2F73h, FBE3h e FD66h a outras portas.
 - Boa parte das variáveis de RAM.

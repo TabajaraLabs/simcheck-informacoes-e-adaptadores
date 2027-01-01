@@ -133,7 +133,7 @@
 	(at 66 60)
 	(path "/799c75dd-8bad-4beb-b8d0-35f87c53034c")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "3M 20-pin zero insertion force socket, through-hole, row spacing 7.62 mm (300 mils), http://multimedia.3m.com/mws/media/494546O/3mtm-dip-sockets-100-2-54-mm-ts0365.pdf")
 	(tags "THT DIP DIL ZIF 7.62mm 300mil Socket")
 	(property "Reference" "BIT1"
@@ -692,7 +692,7 @@
 	(at 84 60)
 	(path "/1e4cba27-cc66-40f2-a10e-1355f5d04c2d")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "3M 20-pin zero insertion force socket, through-hole, row spacing 7.62 mm (300 mils), http://multimedia.3m.com/mws/media/494546O/3mtm-dip-sockets-100-2-54-mm-ts0365.pdf")
 	(tags "THT DIP DIL ZIF 7.62mm 300mil Socket")
 	(property "Reference" "BIT2"
@@ -1251,7 +1251,7 @@
 	(at 102 60)
 	(path "/134bf046-560d-4663-ba41-ceda0a4deb21")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "3M 20-pin zero insertion force socket, through-hole, row spacing 7.62 mm (300 mils), http://multimedia.3m.com/mws/media/494546O/3mtm-dip-sockets-100-2-54-mm-ts0365.pdf")
 	(tags "THT DIP DIL ZIF 7.62mm 300mil Socket")
 	(property "Reference" "BIT3"
@@ -1810,7 +1810,7 @@
 	(at 120 60)
 	(path "/9c4e19a0-b943-49dc-89af-a0845c1083ca")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "3M 20-pin zero insertion force socket, through-hole, row spacing 7.62 mm (300 mils), http://multimedia.3m.com/mws/media/494546O/3mtm-dip-sockets-100-2-54-mm-ts0365.pdf")
 	(tags "THT DIP DIL ZIF 7.62mm 300mil Socket")
 	(property "Reference" "BIT4"
@@ -2369,7 +2369,7 @@
 	(at 138 60)
 	(path "/81d5e769-5280-460e-a16d-ac8d24954e07")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "3M 20-pin zero insertion force socket, through-hole, row spacing 7.62 mm (300 mils), http://multimedia.3m.com/mws/media/494546O/3mtm-dip-sockets-100-2-54-mm-ts0365.pdf")
 	(tags "THT DIP DIL ZIF 7.62mm 300mil Socket")
 	(property "Reference" "BIT5"
@@ -2928,7 +2928,7 @@
 	(at 156 60)
 	(path "/6f2046e9-cec0-4c5b-b9ce-bc7a6adc7c1c")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "3M 20-pin zero insertion force socket, through-hole, row spacing 7.62 mm (300 mils), http://multimedia.3m.com/mws/media/494546O/3mtm-dip-sockets-100-2-54-mm-ts0365.pdf")
 	(tags "THT DIP DIL ZIF 7.62mm 300mil Socket")
 	(property "Reference" "BIT6"
@@ -3487,7 +3487,7 @@
 	(at 174 60)
 	(path "/a1de001f-1abe-47ca-9a0d-0eb60ced540e")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "3M 20-pin zero insertion force socket, through-hole, row spacing 7.62 mm (300 mils), http://multimedia.3m.com/mws/media/494546O/3mtm-dip-sockets-100-2-54-mm-ts0365.pdf")
 	(tags "THT DIP DIL ZIF 7.62mm 300mil Socket")
 	(property "Reference" "BIT7"
@@ -4046,7 +4046,7 @@
 	(at 192 60)
 	(path "/76f1ca8b-3908-4559-9226-abd6990ea398")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "3M 20-pin zero insertion force socket, through-hole, row spacing 7.62 mm (300 mils), http://multimedia.3m.com/mws/media/494546O/3mtm-dip-sockets-100-2-54-mm-ts0365.pdf")
 	(tags "THT DIP DIL ZIF 7.62mm 300mil Socket")
 	(property "Reference" "BIT8"
@@ -4605,7 +4605,7 @@
 	(at 210 60)
 	(path "/8cbf44fc-4126-482b-8868-ada9974991df")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "3M 20-pin zero insertion force socket, through-hole, row spacing 7.62 mm (300 mils), http://multimedia.3m.com/mws/media/494546O/3mtm-dip-sockets-100-2-54-mm-ts0365.pdf")
 	(tags "THT DIP DIL ZIF 7.62mm 300mil Socket")
 	(property "Reference" "BIT9"
@@ -5164,7 +5164,7 @@
 	(at 136 135)
 	(path "/bc5511fd-8abb-4c87-b361-2853ce84f272")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 	(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 	(property "Reference" "C1"
@@ -5345,7 +5345,7 @@
 	(at 193.3 45)
 	(path "/2e826246-032c-4979-bbac-33c79073359d")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 	(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 	(property "Reference" "C10"
@@ -5526,7 +5526,7 @@
 	(at 211.3 45)
 	(path "/8b44f4cb-e5aa-4f0d-9620-7cc31d1899b9")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 	(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 	(property "Reference" "C11"
@@ -5707,7 +5707,7 @@
 	(at 139 128)
 	(path "/b7f928c5-7354-4b12-a601-8ff6ee72f5ed")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "CP, Radial series, Radial, pin pitch=2.50mm, diameter=5mm, height=7mm, Electrolytic Capacitor")
 	(tags "CP Radial series Radial pin pitch 2.50mm diameter 5mm height 7mm Electrolytic Capacitor")
 	(property "Reference" "C2"
@@ -6943,7 +6943,7 @@
 	(at 67.3 45)
 	(path "/42d96917-9f51-49dc-be6e-6b1b994a137b")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 	(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 	(property "Reference" "C3"
@@ -7124,7 +7124,7 @@
 	(at 85.3 45)
 	(path "/cfd91725-0a1d-4e50-8a5a-695f507e2e54")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 	(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 	(property "Reference" "C4"
@@ -7305,7 +7305,7 @@
 	(at 103.3 45)
 	(path "/0005dbce-350a-4569-997c-f6b617122278")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 	(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 	(property "Reference" "C5"
@@ -7486,7 +7486,7 @@
 	(at 121.3 45)
 	(path "/fcd69cc5-c0bd-44f2-ab5e-6fd9d799efee")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 	(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 	(property "Reference" "C6"
@@ -7667,7 +7667,7 @@
 	(at 139.3 45)
 	(path "/59305028-a3f9-4301-99d2-57ccfe30787c")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 	(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 	(property "Reference" "C7"
@@ -7848,7 +7848,7 @@
 	(at 157.3 45)
 	(path "/0d186563-caf2-420b-bf81-b09aa5590b51")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 	(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 	(property "Reference" "C8"
@@ -8029,7 +8029,7 @@
 	(at 175.3 45)
 	(path "/46444ada-418f-4641-ba30-be6745cb0aab")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 	(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 	(property "Reference" "C9"
@@ -8210,7 +8210,7 @@
 	(at 124 128)
 	(path "/e11de9df-612c-440f-8285-e2e87f4d74bf")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 	(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 	(property "Reference" "D1"
@@ -8458,7 +8458,7 @@
 	(at 169 135)
 	(path "/1b2815e0-a7e2-4d5a-9267-283604ec8fa8")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 	(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 	(property "Reference" "D2"
@@ -8706,7 +8706,7 @@
 	(at 169 130)
 	(path "/ff8116c1-a90a-4869-b1fe-4260a76d91a5")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 	(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 	(property "Reference" "D3"
@@ -8954,7 +8954,7 @@
 	(at 107.5 108.8 -90)
 	(path "/ce7da222-b388-45be-9753-42d348fbe5fb")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "Through hole straight pin header, 1x32, 2.54mm pitch, single row")
 	(tags "Through hole pin header THT 1x32 2.54mm single row")
 	(property "Reference" "J1"
@@ -9416,7 +9416,7 @@
 	(at 109 104.5 90)
 	(path "/f6ae8ed4-7b43-4ed9-822d-d866ecd39874")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
 	(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 	(property "Reference" "K1"
@@ -9763,7 +9763,7 @@
 	(at 132 104.5 90)
 	(path "/f0051b86-9eed-405a-8bf8-50ca1659d47c")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
 	(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 	(property "Reference" "K2"
@@ -10110,7 +10110,7 @@
 	(at 155 104.5 90)
 	(path "/ffcf8c6f-cec6-4d1c-8c37-5ccec11dc358")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
 	(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 	(property "Reference" "K3"
@@ -10457,7 +10457,7 @@
 	(at 126 122 90)
 	(path "/f0fd7ed9-253a-4c7a-9077-d875ed020904")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
 	(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 	(property "Reference" "K4"
@@ -10804,7 +10804,7 @@
 	(at 188 134)
 	(path "/c7c8fb93-d534-4dbc-b45f-4d55ba6407e0")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 	(tags "LED")
 	(property "Reference" "LED1"
@@ -10994,7 +10994,7 @@
 	(at 185.5 114)
 	(path "/e41a140e-4358-4e83-9684-b7cae5b203cd")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 	(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 	(property "Reference" "R1"
@@ -11193,7 +11193,7 @@
 	(at 178.5 123.5)
 	(path "/15d783fb-c16a-404b-8b0e-fa722c37a80b")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 	(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 	(property "Reference" "R2"
@@ -11392,7 +11392,7 @@
 	(at 185.5 127.5)
 	(path "/28c22eb9-1425-4edd-b1d2-1db51c5e2b0c")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 	(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 	(property "Reference" "R3"
@@ -11591,7 +11591,7 @@
 	(at 124 133)
 	(path "/e7c503c8-35c2-4260-a5c7-c5ef2170317b")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 	(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 	(property "Reference" "R4"
@@ -11790,7 +11790,7 @@
 	(at 168.5 125)
 	(path "/180d634d-7694-4e12-b611-72742d9195dc")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 	(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 	(property "Reference" "R5"
@@ -11989,7 +11989,7 @@
 	(at 177 118)
 	(path "/9ec8fa81-a7f7-4373-83b3-5bc3d6fa2a74")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)")
 	(tags "to-92 sc-43 sc-43a sot54 PA33 transistor")
 	(property "Reference" "T1"
@@ -12225,7 +12225,7 @@
 	(at 168.5 118)
 	(path "/8e6d1e45-ee19-48cb-ae16-4a3a7bb7ffcb")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)")
 	(tags "to-92 sc-43 sc-43a sot54 PA33 transistor")
 	(property "Reference" "T2"
@@ -12461,7 +12461,7 @@
 	(at 149 122 90)
 	(path "/eb58a67b-68e3-4fbe-945a-2d4ede3ec5bd")
 	(sheetname "/")
-	(sheetfile "../../Users/Alexandre/Documents/Claude/RE Simcheck/bank_adapter/novo_dip16/bank_adapter_dip16_v1.01.kicad_sch")
+	(sheetfile "bank_adapter_dip16_v1.01.kicad_sch")
 	(descr "14-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
 	(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 	(property "Reference" "U1"

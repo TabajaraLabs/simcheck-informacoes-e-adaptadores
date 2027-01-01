@@ -1,6 +1,6 @@
 # SIMCHECK: como funcionam os adaptadores (v1.07, 01/01/2027)
 
-*[English version](../en/SIMCHECK_ADAPTERS_en_v1.07.md)*
+*[English version](../../en/arquivo/SIMCHECK_ADAPTERS_en_v1.07.md)*
 
 Certeza de cada informação: **[ROM]** lido no código da ROM 2.54; **[FOTO]** trilhas nas fotos; **[MED]** medido na bancada; **[MAN]** manual; **[INF]** dedução minha, falta conferir.
 
@@ -40,7 +40,7 @@ Quando o adaptador precisa mudar de configuração, a ROM (rotina E9D1h) põe um
 
 ## 2. Bank Adapter
 
-![Bank Adapter original](../figuras/foto_bank_adapter_frente.jpg)
+![Bank Adapter original](../../figuras/foto_bank_adapter_frente.jpg)
 
 ### 2.1 Para que tantos relés
 
@@ -59,7 +59,7 @@ E8 e D2 usam dois contatos cada, K2 e K3 [INF: dividir a corrente].
 
 ### 2.2 O circuito, peça por peça
 
-![parte de controle](../figuras/foto_bank_adapter_controle.jpg)
+![parte de controle](../../figuras/foto_bank_adapter_controle.jpg)
 
 | Peça | Função | Certeza |
 |---|---|---|
@@ -87,7 +87,7 @@ Na placa das fotos, uma gota de solda unia as pernas de baixo de R2 e R3. O VCC 
 
 ### 2.5 Os capacitores com jumper
 
-![verso com os capacitores](../figuras/foto_bank_adapter_verso.jpg)
+![verso com os capacitores](../../figuras/foto_bank_adapter_verso.jpg)
 
 Os cinco conjuntos do verso são filtros para chips antigos sensíveis a ruído [MAN]. O manual manda desligá-los nos chips modernos. Provável motivo [INF]: o furo filtrado é o E8, que com 1M/4M vira endereço, e um capacitor ali estragaria o sinal.
 
@@ -166,13 +166,13 @@ No menu: F1 entra, F2 passa ao próximo, ESC volta. Do teste 1 ao 6, menos no 4,
 
 Pasta `bank_adapter/novo`. Mesma lógica e mesmo formato da original.
 
-![placa em 3D](../figuras/placa_bank_adapter_3d_v1.03.png)
+![placa em 3D](../../figuras/placa_bank_adapter_3d_v1.03.png)
 
-![desenho da placa](../figuras/placa_bank_adapter_v1.03.png)
+![desenho da placa](../../figuras/placa_bank_adapter_v1.03.png)
 
 Verso, com os textos no cobre:
 
-![verso da placa](../figuras/placa_bank_adapter_verso_v1.03.png)
+![verso da placa](../../figuras/placa_bank_adapter_verso_v1.03.png)
 
 | Qtde | Peça |
 |---|---|
@@ -218,11 +218,11 @@ A ROM original rodou contra a **netlist exportada do KiCad**, com relés, transi
 
 Pasta `adaptador_1e4bits`. Testa um chip por vez e é só de ligações: quatro soquetes, um resistor e uma chave. O projeto é de 2018, feito no Eagle, e foi convertido para o KiCad com as mesmas posições. Na v1.03 as trilhas foram refeitas por roteador automático (Freerouting), com malha de GND nas duas faces. O traçado de 2018, com o XU2 já corrigido, é o da v1.02, em `arquivo`.
 
-![adaptador de 1 e 4 bits](../figuras/placa_1e4bits_3d_v1.03.png)
+![adaptador de 1 e 4 bits](../../figuras/placa_1e4bits_3d_v1.03.png)
 
 Verso, com os textos no cobre:
 
-![verso do adaptador](../figuras/placa_1e4bits_verso_v1.03.png)
+![verso do adaptador](../../figuras/placa_1e4bits_verso_v1.03.png)
 
 | Soquete | Chip | Chave |
 |---|---|---|
