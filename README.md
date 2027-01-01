@@ -28,11 +28,11 @@ Todo adaptador fala com o SIMCHECK por um único pino extra do conector:
 
 | Pasta | Conteúdo | Situação |
 |---|---|---|
-| [docs/pt](docs/pt) | [Manual do firmware 2.54](docs/pt/SIMCHECK254_manual_v1.03.md) e [guia dos adaptadores](docs/pt/ADAPTADORES_SIMCHECK_v1.02.md), em .md e PDF | em português e inglês |
+| [docs/pt](docs/pt) | [Manual do firmware 2.54](docs/pt/SIMCHECK254_manual_v1.04.md) e [guia dos adaptadores](docs/pt/ADAPTADORES_SIMCHECK_v1.03.md), em .md e PDF | em português e inglês |
 | [bank_adapter/original](bank_adapter/original) | esquema do Bank Adapter original, redesenhado | alguns contatos dos relés ainda por medir |
 | [bank_adapter/novo_dip16](bank_adapter/novo_dip16) | versão nova, com relés comuns em soquete DIP-16 (KiCad) | simulada; **não roteada nem montada** |
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulador que roda a ROM contra a netlist do KiCad | funcionando |
-| [adaptador_1e4bits](adaptador_1e4bits) | adaptador DIP de 1 e 4 bits, convertido do Eagle para o KiCad | roteado; **leia o aviso sobre o soquete XU2** |
+| [adaptador_1e4bits](adaptador_1e4bits) | adaptador DIP de 1 e 4 bits, convertido do Eagle para o KiCad | roteado; ainda não fabricado nesta versão |
 | [rom_teste](rom_teste) | fonte de uma ROM com 6 testes de bancada no lugar da DEMO | testada só em emulação |
 | [desmontagem](desmontagem) | ferramentas que criam a listagem comentada a partir do seu dump | funcionando |
 
@@ -44,9 +44,9 @@ Os relés originais são pequenos e difíceis de achar. Esta versão usa relés 
 
 ### Adaptador de 1 e 4 bits
 
-![Adaptador de 1 e 4 bits](docs/figuras/placa_1e4bits_3d_v1.01.png)
+![Adaptador de 1 e 4 bits](docs/figuras/placa_1e4bits_3d_v1.02.png)
 
-**Aviso:** no soquete XU2 (1Mx1, 18 pinos), a placa tem o pino 16 no GND e o /CAS no pino 4. Nesses chips o /CAS é o pino 16. Corrija antes de usar esse soquete.
+A v1.02 corrige o soquete XU2 (1Mx1, 18 pinos): no desenho de 2018 o pino 16 estava no GND e o /CAS no pino 4; agora o /CAS está no pino 16. Os furos aceitam soquetes ZIF.
 
 ### Como usar as ferramentas
 
@@ -104,11 +104,11 @@ Every adapter talks to SIMCHECK through a single extra pin on the connector:
 
 | Folder | Contents | Status |
 |---|---|---|
-| [docs/en](docs/en) | [Firmware 2.54 manual](docs/en/SIMCHECK254_manual_en_v1.03.md) and [adapter guide](docs/en/SIMCHECK_ADAPTERS_en_v1.02.md), as .md and PDF | in Portuguese and English |
+| [docs/en](docs/en) | [Firmware 2.54 manual](docs/en/SIMCHECK254_manual_en_v1.04.md) and [adapter guide](docs/en/SIMCHECK_ADAPTERS_en_v1.03.md), as .md and PDF | in Portuguese and English |
 | [bank_adapter/original](bank_adapter/original) | redrawn schematic of the original Bank Adapter (English PDF: `_en`) | some relay contacts still to be measured |
 | [bank_adapter/novo_dip16](bank_adapter/novo_dip16) | new version with common relays in DIP-16 sockets (KiCad) | simulated; **not routed, not built** |
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulator that runs the ROM against the KiCad netlist | working |
-| [adaptador_1e4bits](adaptador_1e4bits) | 1-bit / 4-bit DIP adapter, converted from Eagle to KiCad | routed; **read the warning about socket XU2** |
+| [adaptador_1e4bits](adaptador_1e4bits) | 1-bit / 4-bit DIP adapter, converted from Eagle to KiCad | routed; this version not manufactured yet |
 | [rom_teste](rom_teste) | source of a ROM with 6 bench tests in place of the DEMO | tested in emulation only |
 | [desmontagem](desmontagem) | tools that create the commented listing from your dump | working |
 
@@ -118,7 +118,7 @@ The original relays are small and hard to find. This version uses 5 V, 8-pin DPD
 
 ### 1-bit / 4-bit adapter
 
-**Warning:** on socket XU2 (18-pin 1Mx1), the board has pin 16 on GND and /CAS on pin 4. On those chips /CAS is pin 16. Fix this before using that socket.
+v1.02 fixes socket XU2 (18-pin 1Mx1): the 2018 design had pin 16 on GND and /CAS on pin 4; now /CAS is on pin 16. The holes take ZIF sockets. The board is pictured above.
 
 ### Using the tools
 

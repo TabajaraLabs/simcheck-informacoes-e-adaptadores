@@ -1,6 +1,6 @@
-# SIMCHECK 2.54 - Functions and peripherals manual (v1.03)
+# SIMCHECK 2.54 - Functions and peripherals manual (v1.04)
 
-*[Versão em português](../pt/SIMCHECK254_manual_v1.03.md)*
+*[Versão em português](../pt/SIMCHECK254_manual_v1.04.md)*
 
 Analysis of a SIMCHECK EPROM with firmware 2.54 (65,536 bytes, md5 `fe029bedc1bc7f9c304a8c39dcd44d08`), cross-checked against the original SIMCHECK/SIMCHECK PLUS manual.
 
@@ -116,7 +116,7 @@ Read in the code (routines C0A5h-C430h and the diagnostic screens) and consisten
 
 **Addresses at the connector:** A0-A7 come from address bits n and n+8; A8 from PA16 and PA17; A9 from the window (4000h or 8000h) and from bit 3 of port 20h.
 
-The protocol used with the adapters is in the [adapter guide](SIMCHECK_ADAPTERS_en_v1.02.md).
+The protocol used with the adapters is in the [adapter guide](SIMCHECK_ADAPTERS_en_v1.03.md).
 
 ### 4.4 Timer and time keeping
 

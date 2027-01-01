@@ -1,6 +1,6 @@
-# SIMCHECK: how the adapters work (v1.02, 1 January 2027)
+# SIMCHECK: how the adapters work (v1.03, 1 January 2027)
 
-*[Versão em português](../pt/ADAPTADORES_SIMCHECK_v1.02.md)*
+*[Versão em português](../pt/ADAPTADORES_SIMCHECK_v1.03.md)*
 
 Certainty of each item: **[ROM]** read in the ROM 2.54 code; **[PHOTO]** traces seen in photos; **[MEAS]** measured on the bench; **[MAN]** manual; **[INF]** my inference, still to be checked.
 
@@ -239,9 +239,9 @@ The original ROM was run against the **netlist exported from KiCad**, with relay
 
 ## 7. 1-bit / 4-bit DIP adapter
 
-Folder `adaptador_1e4bits`. It tests one chip at a time and is wiring only: four sockets, one resistor and one switch. The design dates from 2018, was made in Eagle, and was converted to KiCad with the same positions and traces.
+Folder `adaptador_1e4bits`. It tests one chip at a time and is wiring only: four sockets, one resistor and one switch. The design dates from 2018, was made in Eagle, and was converted to KiCad with the same positions. The traces are also the original ones, except at XU2, which was fixed in v1.02.
 
-![1-bit / 4-bit adapter](../figuras/placa_1e4bits_3d_v1.01.png)
+![1-bit / 4-bit adapter](../figuras/placa_1e4bits_3d_v1.02.png)
 
 | Socket | Chip | Switch |
 |---|---|---|
@@ -251,6 +251,6 @@ Folder `adaptador_1e4bits`. It tests one chip at a time and is wiring only: four
 | XU4 | 20-pin x4: 44256, 1Mx4 | 4 Bit |
 
 - **Data line names:** this schematic uses DQ1 to DQ8, and the rest of the guide uses DQ0 to DQ7. DQ8 here is DQ7 there.
-- **Watch out for XU2:** the board has **pin 16 on GND and /CAS on pin 4**. On 18-pin 1Mx1 chips, /CAS is pin 16. The conversion kept the original design; fix those two connections before using the socket.
+- **XU2 fixed in v1.02:** the 2018 design had pin 16 on GND and /CAS on pin 4, which cannot work with a 1Mx1. Now **/CAS is on pin 16 and pin 4 is left open**. If you built the 2018 board, make the same change with a trace cut and a wire. v1.01 is in `arquivo`.
 - **Change from the Eagle version:** the socket holes went from 0.81 to 1.016 mm, the same as the pin header, so that ZIF sockets fit.
-- **Checks:** all 23 nets match the Eagle design and DRC shows no errors, only silkscreen and library warnings. The version with larger holes has not been manufactured yet.
+- **Checks:** apart from the XU2 fix, the nets match the Eagle design. Schematic and board agree on all 109 pins, and DRC shows no errors and no missing connections, only silkscreen and library warnings. v1.02 has not been manufactured yet.
