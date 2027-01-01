@@ -2,7 +2,7 @@ from simula_netlist import *
 import sys,os,time
 T=os.path.join(os.path.dirname(os.path.abspath(sys.argv[0])),'')
 r=open(os.environ.get('SIMCHECK_ROM','rom.bin'),'rb').read()   # dump da sua EPROM 2.54
-N,O=(T+'bank_adapter_dip16_v1.01.xml',NOVO),(T+'bank_adapter_original_v1.01.xml',ORIG)
+N,O=(T+'bank_adapter_v1.03.xml',NOVO),(T+'bank_adapter_original_v1.01.xml',ORIG)
 c=lambda t,n=1:{b:dict(t=t) for b in range(n)}
 P=[('NOVO 1x 4164',N,c(64),()),('NOVO 9x 4164',N,c(64,9),()),('NOVO 1x 41256',N,c(256),()),('NOVO 5x 1Mx1',N,c(1024,5),()),('NOVO 1x 4Mx1',N,c(4096),()),
 ('ORIG 1x 4164',O,c(64),()),('ORIG 4164 + GOTA',O,c(64),[(('R2','2'),('R3','2'))]),('NOVO sem chip',N,{},())]

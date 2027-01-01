@@ -1,6 +1,6 @@
-# SIMCHECK: como funcionam os adaptadores (v1.05, 01/01/2027)
+# SIMCHECK: como funcionam os adaptadores (v1.06, 01/01/2027)
 
-*[English version](../en/SIMCHECK_ADAPTERS_en_v1.05.md)*
+*[English version](../en/SIMCHECK_ADAPTERS_en_v1.06.md)*
 
 Certeza de cada informação: **[ROM]** lido no código da ROM 2.54; **[FOTO]** trilhas nas fotos; **[MED]** medido na bancada; **[MAN]** manual; **[INF]** dedução minha, falta conferir.
 
@@ -162,17 +162,17 @@ No menu: F1 entra, F2 passa ao próximo, ESC volta. Do teste 1 ao 6, menos no 4,
 | DQ0-DQ7 e DP | pulsos durante a escrita, o pino escolhido em 0 | osciloscópio disparado por /W |
 | /CASP (28) | [INF] | conferir no osciloscópio |
 
-## 5. Placa nova com relés em soquete DIP-16
+## 5. Bank Adapter novo
 
-Pasta `bank_adapter/novo_dip16`. Mesma lógica e mesmo formato da original.
+Pasta `bank_adapter/novo`. Mesma lógica e mesmo formato da original.
 
-![placa em 3D](../figuras/placa_dip16_3d_v1.02.png)
+![placa em 3D](../figuras/placa_bank_adapter_3d_v1.03.png)
 
-![desenho da placa](../figuras/placa_dip16_v1.02.png)
+![desenho da placa](../figuras/placa_bank_adapter_v1.03.png)
 
 Verso, com os textos no cobre:
 
-![verso da placa](../figuras/placa_dip16_verso_v1.02.png)
+![verso da placa](../figuras/placa_bank_adapter_verso_v1.03.png)
 
 | Qtde | Peça |
 |---|---|
@@ -191,7 +191,7 @@ Verso, com os textos no cobre:
 - **Furos dos ZIF:** 1,0 mm, iguais aos da barra de pinos. Os pinos do soquete ZIF são mais grossos que os de um CI.
 - **Medidas:** o contorno saiu das fotos, com o conector como régua (erro de uns 2 mm). Imprima em 1:1 e ponha sobre a original antes de mandar fazer.
 - O J1 é uma barra reta para baixo, como na original.
-- **Roteada na v1.02** por roteador automático (Freerouting): sinais de 0,3 mm, vias de 0,9/0,45 mm e malha de GND nas duas faces. O DRC não tem erros nem ligações faltando, só dois avisos de serigrafia na borda.
+- **Roteada desde a v1.02** por roteador automático (Freerouting): sinais de 0,3 mm, vias de 0,9/0,45 mm e malha de GND nas duas faces. O DRC não tem erros nem ligações faltando, só um aviso de serigrafia na borda.
 - **Ainda não foi fabricada nem montada.**
 
 ### 5.1 Resultado da simulação
