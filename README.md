@@ -44,6 +44,12 @@ Os relés originais são pequenos e difíceis de achar. Esta versão usa relés 
 
 ### Adaptador de 1 e 4 bits
 
+A placa de 2018, montada / the 2018 board, assembled:
+
+![Adaptador de 2018](docs/figuras/foto_adaptador_1e4bits_2018.jpg)
+
+A v1.02 no KiCad / v1.02 in KiCad:
+
 ![Adaptador de 1 e 4 bits](docs/figuras/placa_1e4bits_3d_v1.02.png)
 
 A v1.02 corrige o soquete XU2 (1Mx1, 18 pinos): no desenho de 2018 o pino 16 estava no GND e o /CAS no pino 4; agora o /CAS está no pino 16. Os furos aceitam soquetes ZIF.
