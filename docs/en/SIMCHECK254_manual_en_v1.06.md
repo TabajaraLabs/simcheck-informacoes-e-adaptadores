@@ -1,10 +1,10 @@
-# SIMCHECK 2.54 - Functions and peripherals manual (v1.05)
+# SIMCHECK 2.54 - Functions and peripherals manual (v1.06)
 
-*[Versão em português](../pt/SIMCHECK254_manual_v1.05.md)*
+*[Versão em português](../pt/SIMCHECK254_manual_v1.06.md)*
 
 Analysis of a SIMCHECK EPROM with firmware 2.54 (65,536 bytes, md5 `fe029bedc1bc7f9c304a8c39dcd44d08`), cross-checked against the original SIMCHECK/SIMCHECK PLUS manual.
 
-**Certainty marks:** **[ROM]** = read in the code; **[MAN]** = stated in the manufacturer's manual; **[INF]** = my own inference, not yet confirmed on the board. The code was read and partly run in emulation. Nothing in this manual was measured on a real unit.
+**Certainty marks:** **[ROM]** = read in the code; **[MAN]** = stated in the manufacturer's manual; **[UNIT]** = seen on a real unit; **[INF]** = my own inference, not yet confirmed on the board. The code was read and partly run in emulation. Nothing in this manual was measured on a real unit.
 
 The EPROM is not in this repository: the firmware belongs to INNOVENTIONS.
 
@@ -284,14 +284,26 @@ I²C protocol done in software (bit-banged); address A0h for writing and A1h for
 |---|---|
 | 0 | signature BFh (without it: "NVRAM WAS NOT DETECTED" / "SETUP FAILED") |
 | 1 to 26 | copied to RAM 700h-719h |
-| RAM 700h | forced size |
+| RAM 700h | forced size (61h = automatic) |
 | RAM 701h | number of bits |
-| RAM 702h | speed (61h = automatic [INF]) |
-| RAM 70Bh-714h | skip flags: BASIC, V.C., PAGE, V.B., MARCH, R.R., R.S., C.H., F.T., LONG |
+| RAM 702h | speed (61h = automatic) |
+| RAM 703h, 704h, 707h, 709h | module type options |
+| RAM 705h, 706h | selected Presence Detect table |
+| RAM 708h | 1 = the speed in 702h is only a limit |
+| RAM 70Ah | 1 = short BASIC (partial test) |
+| RAM 70Bh-713h | skip flags: BASIC, V.C., PAGE, V.B., MARCH, R.R., R.S., C.H., F.T. |
+| RAM 714h | 1 = use the 40-BIT PORT |
+| RAM 715h | no use found |
+| RAM 716h | 1 = EDO test enabled |
+| RAM 717h-719h | limits for soft errors, Relative Refresh and Relative Spikes (0 = no limit) |
+
+Read from a unit with the factory setup: `61 01 61 00 00 00 10`, and zeros from there on (700h to 714h). [UNIT]
 
 ## 12. Serial link to the PC
 
-The manual says the protocol is proprietary and does not publish it; what follows came from the code. DB9 connector: pin 2 TxD, pin 3 RxD, pin 5 GND [MAN]. The firmware sets 8N1 and CSR=BBh, which gives **9600 bps** with a 3.6864 MHz crystal [INF].
+The manual says the protocol is proprietary and does not publish it; what follows came from the code and was checked on 1 January 2027 by talking to a real unit (**[UNIT]**). DB9 connector: pin 2 TxD, pin 3 RxD, pin 5 GND [MAN]. The link runs at **9600 bps, 8N1**. [ROM][UNIT]
+
+The [SIMCHECK Link](../../programa_pc) program uses this protocol.
 
 ### 12.1 PC to SIMCHECK
 
@@ -302,27 +314,41 @@ The manual says the protocol is proprietary and does not publish it; what follow
 | `2` | F2 |
 | `3` | F3 |
 | `{L` | answers `*` and the current phase (60Eh) |
-| `{S` | standby only: answers `*`, receives 22 bytes (into 700h), returns an index after each byte, and writes the EEPROM |
-| `{R` | standby only: sends `*`, 21 bytes from 700h, `C` and the 8-bit sum |
+| `{S` | standby only: answers `*`, receives 22 bytes (into 700h to 715h), returns each byte **plus 1**, writes the EEPROM and answers `*` at the end |
+| `{R` | standby only: sends `*`, 21 bytes from 700h, `C` and the 8-bit sum [UNIT] |
 
 Outside standby, `{S` returns the phase code and `{R` returns `{`.
 
-**Warning (firmware bug):** if `{` is followed by any byte other than `L`, `S` or `R`, the code at 0147h-0153h enters a loop with no exit (the `jne` at 0153h goes back to 0147h with the same AL). The unit hangs until it is switched off. Checked byte by byte in the ROM; not tried on a unit.
+**Warning (firmware bug):** if `{` is followed by any byte other than `L`, `S` or `R`, the code at 0147h-0153h enters a loop with no exit (the `jne` at 0153h goes back to 0147h with the same AL). The unit hangs until it is switched off. The same happens if the read falls **between** the `{` and the letter. So both must go together and away from the moment of the read: send an ESC, note when the answer starts, and send the command in the middle of one of the next 200 ms intervals. Checked byte by byte in the ROM; the hang was not provoked on the unit.
+
+**Timing.** The unit reads **one byte every 200 ms** (measured: 200.07 ms) and the SCC2691 holds only a few bytes. Send one key at a time, about 0.45 s apart. During `{S`, each byte has a deadline of a fraction of a second.
 
 ### 12.2 SIMCHECK to PC
 
-Records end with CR (0Dh). The LCD text is mirrored, which makes a "remote display" possible.
+Records end with CR (0Dh). Not all of them carry an LCD position: for the loose fields (`s`, `t`, `z`, `d`) it depends on the phase. The clock (`t`) is sent by the interrupt and **may fall in the middle of another message**.
 
-| Letter | Contents | Certainty |
-|---|---|---|
-| `a` | cursor position, followed by the text | high |
-| `b` | CGRAM set loaded (`1` or `2`) | high |
-| `g` | start of text | high |
-| `l`, `x` | test phase (60Eh), repeated | high |
-| `t` | elapsed time | high |
-| `m` | module type (`1`, `2`, `3`, `0`) | medium |
-| `s` | comes before the speed text | medium |
-| `c`, `d`, `e`, `f`, `h..k`, `o`, `q`, `r`, `u`, `v`, `w`, `y`, `z` | screen events and results | meaning not confirmed |
+| Letter | Contents |
+|---|---|
+| `a` | cursor position (80h = line 1, C0h = line 2), followed by the text |
+| `b` | symbol set loaded (`1` or `2`), repeated |
+| `c` | event: `00` clears the screen in standby, `11` clears line 2, `55` end of a SINGLE BIT pass, `44` end of AUTO-LOOP |
+| `d` | bit map: symbol (+30h) and count (+30h); symbol 7 = good |
+| `e` | error code, repeated: `1` no memory, `2` wiring, short or address, `3` bad bit, `4` speed limit, `5` Presence Detect |
+| `f` | soft errors, binary, repeated |
+| `g` | bit map on the display, from column 8: `F` = fault, `_` or 07h = no fault |
+| `k`, `r` | Relative Spikes and Relative Refresh, repeated |
+| `l`, `x` | start and end of a phase (60Eh, binary), repeated |
+| `m` | module, repeated: `0` 30-pin SIMM, `1` PS/2, `2` AST, `3` x16, `5` chips in the adapter, `6` 40-BIT PORT, `7` SRAM |
+| `q` | SINGLE BIT: bit (+30h) and state: `?` testing, 07h good, `F` fault |
+| `s` | speed, for example `105nS` |
+| `t` | time: `t0:05.0` in full, `t.2` tenths only, `t00` reset |
+| `u` | memory type, as text [ROM] |
+| `v` | voltage code (section 10), repeated; `voo` = off |
+| `w` | full-screen text |
+| `y` | AUTO-LOOP or bit counter |
+| `z` | size, for example `64Kx8` |
+
+`k`, `u`, `e4` and `e5` were only seen in the code. `e1`, `e2` and `e3` showed up in the emulator, with memory missing, shorted and with one bad bit.
 
 ## 13. Expansions and adapters
 
@@ -482,7 +508,7 @@ The names are mine, in Portuguese; the listing created by `desmontagem/gera.py` 
 - The SRAM tester in detail.
 - Bit 7 of port 20h and bits 2-3 of port 40h.
 - Accesses to other ports at 2F73h, FBE3h and FD66h.
-- Several letters of the serial protocol and many RAM variables.
+- Many RAM variables.
 
 To settle the latches, the short way is the F2 diagnostic (DATA PATH) with an oscilloscope on pins 38, 40, 42 and 44 of the 50-pin connector.
 

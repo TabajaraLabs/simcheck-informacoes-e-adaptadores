@@ -28,13 +28,20 @@ Todo adaptador fala com o SIMCHECK por um único pino extra do conector:
 
 | Pasta | Conteúdo | Situação |
 |---|---|---|
-| [docs/pt](docs/pt) | [Manual do firmware 2.54](docs/pt/SIMCHECK254_manual_v1.05.md) e [guia dos adaptadores](docs/pt/ADAPTADORES_SIMCHECK_v1.07.md), em .md e PDF | em português e inglês |
+| [docs/pt](docs/pt) | [Manual do firmware 2.54](docs/pt/SIMCHECK254_manual_v1.06.md) e [guia dos adaptadores](docs/pt/ADAPTADORES_SIMCHECK_v1.07.md), em .md e PDF | em português e inglês |
 | [bank_adapter/original](bank_adapter/original) | esquema do Bank Adapter original, redesenhado | alguns contatos dos relés ainda por medir |
 | [bank_adapter/novo](bank_adapter/novo) | versão nova, com relés comuns em soquete DIP-16 (KiCad) | roteada e simulada; **ainda não fabricada nem montada** |
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulador que roda a ROM contra a netlist do KiCad | funcionando |
 | [adaptador_1e4bits](adaptador_1e4bits) | adaptador DIP de 1 e 4 bits, convertido do Eagle para o KiCad | roteado; ainda não fabricado nesta versão |
 | [rom_teste](rom_teste) | [patch IPS](rom_teste/simcheck254_teste_v1.01.ips) e fonte de uma ROM com 6 testes de bancada no lugar da DEMO | testada só em emulação |
+| [programa_pc](programa_pc) | **SIMCHECK Link**: programa de PC para o SIMCHECK clássico com o módulo serial (Python) | protocolo conferido no aparelho; programa em teste |
 | [desmontagem](desmontagem) | ferramentas que criam a listagem comentada a partir do seu dump | funcionando |
+
+### SIMCHECK Link
+
+Tela do SIMCHECK no PC, teclas remotas, mapa dos chips, registro dos testes com relatório e planilha, e cópia do setup. Para o SIMCHECK / SIMCHECK PLUS clássico, firmware 2.54; **não serve para o SIMCHECK II**. Traz uma demonstração com um teste real gravado, que roda sem o aparelho. Instruções em [programa_pc](programa_pc/LEIA-ME_simcheck_link_v1.01.md).
+
+![SIMCHECK Link](docs/figuras/simcheck_link_v1.01.png)
 
 ### Bank Adapter novo
 
@@ -114,13 +121,18 @@ Every adapter talks to SIMCHECK through a single extra pin on the connector:
 
 | Folder | Contents | Status |
 |---|---|---|
-| [docs/en](docs/en) | [Firmware 2.54 manual](docs/en/SIMCHECK254_manual_en_v1.05.md) and [adapter guide](docs/en/SIMCHECK_ADAPTERS_en_v1.07.md), as .md and PDF | in Portuguese and English |
+| [docs/en](docs/en) | [Firmware 2.54 manual](docs/en/SIMCHECK254_manual_en_v1.06.md) and [adapter guide](docs/en/SIMCHECK_ADAPTERS_en_v1.07.md), as .md and PDF | in Portuguese and English |
 | [bank_adapter/original](bank_adapter/original) | redrawn schematic of the original Bank Adapter (English PDF: `_en`) | some relay contacts still to be measured |
 | [bank_adapter/novo](bank_adapter/novo) | new version with common relays in DIP-16 sockets (KiCad) | routed and simulated; **not manufactured or built yet** |
 | [bank_adapter/simulacao](bank_adapter/simulacao) | emulator that runs the ROM against the KiCad netlist | working |
 | [adaptador_1e4bits](adaptador_1e4bits) | 1-bit / 4-bit DIP adapter, converted from Eagle to KiCad | routed; this version not manufactured yet |
 | [rom_teste](rom_teste) | [IPS patch](rom_teste/simcheck254_teste_v1.01.ips) and source of a ROM with 6 bench tests in place of the DEMO | tested in emulation only |
+| [programa_pc](programa_pc) | **SIMCHECK Link**: PC program for the classic SIMCHECK with the serial module (Python) | protocol checked on a real unit; program under test |
 | [desmontagem](desmontagem) | tools that create the commented listing from your dump | working |
+
+### SIMCHECK Link
+
+The SIMCHECK screen on your PC, remote keys, a chip map, a test log with report and spreadsheet, and setup backup. For the classic SIMCHECK / SIMCHECK PLUS with firmware 2.54; **it is not for the SIMCHECK II**. It includes a demo with a recorded real test, which runs without the unit. The interface is in Portuguese. On Windows with Python 3, run `programa_pc/SIMCHECK_Link.bat`, pick the COM port and click "Conectar". Pictured above.
 
 ### New Bank Adapter
 

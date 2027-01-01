@@ -1,6 +1,6 @@
 # SIMCHECK 2.54 - Manual de funções e periféricos (v1.05)
 
-*[English version](../en/SIMCHECK254_manual_en_v1.05.md)*
+*[English version](../../en/arquivo/SIMCHECK254_manual_en_v1.05.md)*
 
 Análise de uma EPROM do SIMCHECK com firmware 2.54 (65.536 bytes, md5 `fe029bedc1bc7f9c304a8c39dcd44d08`), cruzada com o manual original do SIMCHECK/SIMCHECK PLUS.
 
@@ -116,7 +116,7 @@ Lido no código (rotinas C0A5h-C430h e telas do diagnóstico) e coerente com a e
 
 **Endereços no conector:** A0-A7 saem dos bits n e n+8 do endereço; A8 de PA16 e PA17; A9 da janela (4000h ou 8000h) e do bit 3 da porta 20h.
 
-O protocolo com os adaptadores está no [guia dos adaptadores](../pt).
+O protocolo com os adaptadores está no [guia dos adaptadores](../../pt).
 
 ### 4.4 Temporizador e tempo
 
@@ -132,11 +132,11 @@ O firmware carrega 8 caracteres próprios na CGRAM (`LCD_CarregaCGRAM`, 64 bytes
 
 **Conjunto A (C025h)** - barra de progresso, seta e visto:
 
-![conjunto A](../figuras/cgram_A_v1.01.png)
+![conjunto A](../../figuras/cgram_A_v1.01.png)
 
 **Conjunto B (C065h)** - "relógio/temporizador" girando, setas e visto:
 
-![conjunto B](../figuras/cgram_B_v1.01.png)
+![conjunto B](../../figuras/cgram_B_v1.01.png)
 
 O manual chama a animação de teste de "graphic display". Os rótulos embaixo de cada desenho são meus.
 
